@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy — VelaPulse</title>
+  <style>
+    :root {
+      --canvas: #F3F5F8;
+      --surface: #FFFFFF;
+      --tonal: #EAEEF5;
+      --text: #111827;
+      --sub: #4B5563;
+      --muted: #6B7280;
+      --accent: #2563EB;
+      --accent-soft: #E8F0FE;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --canvas: #0E1117;
+        --surface: #171B24;
+        --tonal: #1F2532;
+        --text: #F3F4F6;
+        --sub: #9CA3AF;
+        --muted: #6B7280;
+        --accent: #5B9BFF;
+        --accent-soft: #172542;
+      }
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--canvas);
+      color: var(--text);
+      line-height: 1.62;
+      padding: 24px 16px 56px;
+    }
+    .wrap { max-width: 760px; margin: 0 auto; }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 20px;
+    }
+    h1 { font-size: 26px; font-weight: 700; letter-spacing: -0.02em; }
+    .meta { color: var(--sub); font-size: 13.5px; margin-top: 2px; }
+    .lang-toggle {
+      display: inline-flex;
+      background: var(--tonal);
+      padding: 4px;
+      border-radius: 12px;
+      gap: 4px;
+    }
+    .lang-btn {
+      border: 0;
+      background: transparent;
+      color: var(--sub);
+      font-weight: 600;
+      font-size: 13px;
+      padding: 7px 14px;
+      border-radius: 9px;
+      cursor: pointer;
+    }
+    .lang-btn.active {
+      background: var(--accent);
+      color: #FFFFFF;
+    }
+    .card {
+      background: var(--surface);
+      border-radius: 20px;
+      padding: 22px 24px;
+      margin-bottom: 14px;
+    }
+    .callout {
+      background: var(--accent-soft);
+      color: var(--accent);
+      border-radius: 16px;
+      padding: 16px 18px;
+      margin-bottom: 16px;
+      font-weight: 600;
+      font-size: 14.5px;
+    }
+    h2 {
+      font-size: 17px;
+      font-weight: 700;
+      margin-bottom: 10px;
+      color: var(--text);
+    }
+    p { color: var(--sub); margin-bottom: 10px; font-size: 14.5px; }
+    ul { padding-left: 20px; color: var(--sub); font-size: 14.5px; }
+    li { margin-bottom: 8px; }
+    strong { color: var(--text); }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 12.5px;
+      margin-top: 24px;
+    }
+    .hidden { display: none; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div>
+        <h1 id="pageTitle">Privacy Policy — VelaPulse</h1>
+        <div class="meta" id="pageMeta">Package: com.velapulse.watch · Effective: December 7, 2026</div>
+      </div>
+      <div class="lang-toggle" role="tablist" aria-label="Language">
+        <button class="lang-btn active" id="btnEn" onclick="setLang('en')">English</button>
+        <button class="lang-btn" id="btnVi" onclick="setLang('vi')">Tiếng Việt</button>
+      </div>
+    </header>
+
+    <!-- ENGLISH -->
+    <main id="contentEn">
+      <div class="callout">
+        100% Local Processing · Zero Ads · Zero Personal Data Collection
+      </div>
+
+      <div class="card">
+        <h2>1. Overview</h2>
+        <p><strong>VelaPulse</strong> is an independent companion application designed for Xiaomi Vela smartwatches (currently optimized for Xiaomi Watch S5). We respect your privacy and designed the App so that all watch pairing keys, notifications, contacts, calendar events, and watchface photos stay strictly on your own device.</p>
+        <p>We do not operate any backend server that collects, stores, sells, or shares your personal information.</p>
+      </div>
+
+      <div class="card">
+        <h2>2. Permissions &amp; Local Data Processing</h2>
+        <p>Permissions are requested only when you enable the corresponding feature, and all data is processed locally on your phone solely to communicate with your paired Xiaomi Vela watch (such as Watch S5) over encrypted Bluetooth:</p>
+        <ul>
+          <li><strong>Bluetooth / Nearby Devices:</strong> Connects directly to your paired watch to sync time, weather, notifications, live navigation maps, .bin watchfaces, and .rpk watch apps.</li>
+          <li><strong>Notification Access:</strong> Forwards alerts from your chosen apps to your watch, supports two-way dismissal, and counts unread messages locally for watchface badges.</li>
+          <li><strong>Contacts &amp; Phone State:</strong> Used locally to show caller names, sync favorite/SOS contacts, and support call rejection on the watch.</li>
+          <li><strong>Calendar:</strong> Reads upcoming events locally to sync them to your watch.</li>
+          <li><strong>Photos &amp; On-Device AI:</strong> Processes images locally (including on-device ML Kit face detection) to build custom .bin watchfaces.</li>
+          <li><strong>Mi Fitness Log (.zip):</strong> Imported locally once to extract your own watch Bluetooth authentication key, stored privately on your phone.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>3. Optional Third-Party Network Services</h2>
+        <p>Core companion features work locally over encrypted Bluetooth. Network requests are made directly over HTTPS only when you use map, weather, or billing features:</p>
+        <ul>
+          <li><strong>Map Tiles (OpenStreetMap / Esri / OpenFreeMap):</strong> Loaded directly over HTTPS when viewing or rendering maps for your phone and watch.</li>
+          <li><strong>Place Search &amp; Geocoding (Photon by Komoot &amp; Nominatim):</strong> Receive search queries and approximate map viewport/location bias over HTTPS only when you search for places or addresses.</li>
+          <li><strong>Turn-by-Turn Routing (OSRM):</strong> Receives origin/destination coordinates over HTTPS only when calculating a navigation route or automatic off-route rerouting.</li>
+          <li><strong>Vietmap (Optional — Vietnam Mode):</strong> Contacted only if you manually configure your own personal Vietmap API key in Settings for live traffic congestion colors and toll/ferry avoidance.</li>
+          <li><strong>Weather (Open-Meteo):</strong> When you enable GPS weather sync, approximate coordinates are sent over HTTPS to retrieve local forecasts.</li>
+          <li><strong>Subscriptions &amp; In-App Purchases (Google Play Billing):</strong> Yearly subscriptions (including the 7-day free trial) and one-time Pro upgrades are processed securely by Google Play Billing. We never see or store your payment card details.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>4. No Ads, No Trackers &amp; Redacted Bug Reports</h2>
+        <p>VelaPulse contains <strong>no advertisements</strong> and no third-party analytics SDKs. If you manually choose to export a bug report for support, the App automatically redacts API keys, hexadecimal encryption keys, Bluetooth MAC addresses, and phone numbers before sharing.</p>
+      </div>
+
+      <div class="card">
+        <h2>5. Disclaimer &amp; Contact</h2>
+        <p>VelaPulse is an independent third-party companion application designed for Xiaomi Vela watches (optimized for Xiaomi Watch S5) and is not affiliated with or endorsed by Xiaomi Inc.</p>
+        <p>For privacy inquiries or support, please contact: <a href="mailto:support@velapulse.app"><strong>support@velapulse.app</strong></a>.</p>
+      </div>
+    </main>
+
+    <!-- VIETNAMESE -->
+    <main id="contentVi" class="hidden">
+      <div class="callout">
+        100% Xử lý cục bộ trên thiết bị · Không quảng cáo · Không thu thập dữ liệu cá nhân
+      </div>
+
+      <div class="card">
+        <h2>1. Tổng quan</h2>
+        <p><strong>VelaPulse</strong> là ứng dụng đồng hành độc lập được thiết kế cho đồng hồ chạy nền tảng Xiaomi Vela (hiện tối ưu chuyên sâu cho Xiaomi Watch S5). Toàn bộ khóa kết nối đồng hồ, thông báo, danh bạ, lịch hẹn và kho ảnh mặt đồng hồ được xử lý hoàn toàn cục bộ trên điện thoại của bạn.</p>
+        <p>Chúng tôi không vận hành máy chủ thu thập, lưu trữ, bán hay chia sẻ dữ liệu cá nhân của người dùng.</p>
+      </div>
+
+      <div class="card">
+        <h2>2. Quyền hệ thống &amp; Cách xử lý dữ liệu</h2>
+        <p>Ứng dụng chỉ yêu cầu quyền khi bạn chủ động sử dụng tính năng tương ứng và xử lý hoàn toàn cục bộ để truyền trực tiếp qua Bluetooth mã hóa tới đồng hồ Xiaomi Vela đã ghép đôi (như Watch S5):</p>
+        <ul>
+          <li><strong>Bluetooth / Thiết bị lân cận:</strong> Kết nối trực tiếp với đồng hồ để đồng bộ thời gian, thời tiết, thông báo, dẫn đường bản đồ, cài mặt đồng hồ .bin và ứng dụng .rpk.</li>
+          <li><strong>Truy cập thông báo:</strong> Chuyển tiếp thông báo từ các ứng dụng bạn chọn sang đồng hồ, đồng bộ đã đọc 2 chiều và đếm số tin nhắn chưa đọc cho badge mặt đồng hồ.</li>
+          <li><strong>Danh bạ &amp; Trạng thái cuộc gọi:</strong> Tra cứu cục bộ tên người gọi đến, đồng bộ danh bạ yêu thích/SOS và hỗ trợ nút từ chối cuộc gọi trên đồng hồ.</li>
+          <li><strong>Lịch (Calendar):</strong> Đọc cục bộ sự kiện sắp tới để đồng bộ sang đồng hồ.</li>
+          <li><strong>Ảnh &amp; AI trên thiết bị:</strong> Xử lý ảnh và tự nhận diện khuôn mặt ngay trên máy (ML Kit) để tạo mặt đồng hồ .bin.</li>
+          <li><strong>Tệp nhật ký Mi Fitness (.zip):</strong> Chỉ đọc cục bộ 1 lần để lấy khóa mã hóa kết nối đồng hồ của chính bạn và lưu riêng trên máy.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>3. Kết nối mạng tùy chọn tới bên thứ ba</h2>
+        <p>Các tính năng đồng hành cốt lõi hoạt động cục bộ qua Bluetooth mã hóa. Ứng dụng chỉ gửi yêu cầu mạng trực tiếp qua HTTPS khi bạn sử dụng bản đồ, thời tiết hoặc thanh toán nâng cấp:</p>
+        <ul>
+          <li><strong>Nền bản đồ (OpenStreetMap / Esri / OpenFreeMap):</strong> Tải trực tiếp qua HTTPS khi bạn xem hoặc kết xuất bản đồ sang đồng hồ.</li>
+          <li><strong>Tìm kiếm địa điểm &amp; Địa chỉ (Photon của Komoot &amp; Nominatim):</strong> Chỉ nhận từ khóa tìm kiếm và vùng bản đồ tương đối qua HTTPS khi bạn tìm địa điểm.</li>
+          <li><strong>Dẫn đường từng ngã rẽ (OSRM):</strong> Chỉ nhận tọa độ điểm đi/điểm đến qua HTTPS khi bạn tạo lộ trình hoặc tự động tính lại tuyến khi đi lệch đường.</li>
+          <li><strong>Vietmap (Tùy chọn — Chế độ Việt Nam):</strong> Chỉ kết nối nếu bạn tự nhập Vietmap API Key cá nhân trong phần Cài đặt để bật màu mật độ giao thông và tránh trạm thu phí / phà.</li>
+          <li><strong>Thời tiết (Open-Meteo):</strong> Khi bạn chủ động bật thời tiết theo GPS, tọa độ khu vực được gửi qua HTTPS để tải dự báo thời tiết.</li>
+          <li><strong>Gói thuê bao &amp; Mua hàng trong ứng dụng (Google Play Billing):</strong> Gói thuê bao hàng năm (gồm 7 ngày dùng thử miễn phí) và các gói nâng cấp mua 1 lần được xử lý an toàn trực tiếp qua Google Play Billing. Chúng tôi không truy cập hay lưu thông tin thẻ thanh toán.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>4. Không quảng cáo &amp; Báo cáo lỗi đã che khóa bí mật</h2>
+        <p>VelaPulse hoàn toàn <strong>không chứa quảng cáo</strong> và không gắn SDK theo dõi hành vi. Nếu bạn chủ động xuất báo cáo lỗi để nhờ hỗ trợ, ứng dụng tự động ẩn toàn bộ API key, khóa mã hóa dạng hex, địa chỉ MAC Bluetooth và số điện thoại trước khi chia sẻ.</p>
+      </div>
+
+      <div class="card">
+        <h2>5. Tuyên bố miễn trừ &amp; Liên hệ</h2>
+        <p>VelaPulse là ứng dụng đồng hành bên thứ 3 độc lập thiết kế cho đồng hồ Xiaomi Vela (tối ưu cho Xiaomi Watch S5), không thuộc và không liên kết với Xiaomi Inc.</p>
+        <p>Mọi thắc mắc về quyền riêng tư hoặc hỗ trợ kỹ thuật, vui lòng liên hệ: <a href="mailto:support@velapulse.app"><strong>support@velapulse.app</strong></a>.</p>
+      </div>
+    </main>
+
+    <footer>VelaPulse · com.velapulse.watch</footer>
+  </div>
+  <script>
+    function setLang(lang) {
+      var isVi = lang === 'vi';
+      document.getElementById('contentEn').classList.toggle('hidden', isVi);
+      document.getElementById('contentVi').classList.toggle('hidden', !isVi);
+      document.getElementById('btnEn').classList.toggle('active', !isVi);
+      document.getElementById('btnVi').classList.toggle('active', isVi);
+      document.getElementById('pageTitle').textContent = isVi ? 'Chính sách bảo mật — VelaPulse' : 'Privacy Policy — VelaPulse';
+      document.getElementById('pageMeta').textContent = isVi
+        ? 'Gói ứng dụng: com.velapulse.watch · Hiệu lực: 07/12/2026'
+        : 'Package: com.velapulse.watch · Effective: December 7, 2026';
+      document.documentElement.lang = isVi ? 'vi' : 'en';
+    }
+    if ((navigator.language || '').toLowerCase().startsWith('vi')) {
+      setLang('vi');
+    }
+  </script>
+</body>
+</html>
