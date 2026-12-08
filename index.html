@@ -89,9 +89,21 @@
       color: var(--text);
     }
     p { color: var(--sub); margin-bottom: 10px; font-size: 14.5px; }
+    p:last-child { margin-bottom: 0; }
     ul { padding-left: 20px; color: var(--sub); font-size: 14.5px; }
-    li { margin-bottom: 8px; }
+    ul ul { margin-top: 6px; }
+    li { margin-bottom: 9px; }
+    li:last-child { margin-bottom: 0; }
     strong { color: var(--text); }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.87em;
+      background: var(--tonal);
+      color: var(--text);
+      padding: 1px 5px;
+      border-radius: 5px;
+      word-break: break-word;
+    }
     a { color: var(--accent); text-decoration: none; }
     a:hover { text-decoration: underline; }
     footer {
@@ -108,7 +120,7 @@
     <header>
       <div>
         <h1 id="pageTitle">Privacy Policy — VelaPulse</h1>
-        <div class="meta" id="pageMeta">Package: com.velapulse.watch · Effective: December 7, 2026</div>
+        <div class="meta" id="pageMeta">Developer: TinnhLabs · Package: com.velapulse.watch · Effective: December 2026</div>
       </div>
       <div class="lang-toggle" role="tablist" aria-label="Language">
         <button class="lang-btn active" id="btnEn" onclick="setLang('en')">English</button>
@@ -119,104 +131,130 @@
     <!-- ENGLISH -->
     <main id="contentEn">
       <div class="callout">
-        100% Local Processing · Zero Ads · Zero Personal Data Collection
+        100% On-Device Processing · Zero Ads · Zero Analytics · Zero Developer Servers
       </div>
 
       <div class="card">
-        <h2>1. Overview</h2>
-        <p><strong>VelaPulse</strong> is an independent companion application designed for Xiaomi Vela smartwatches (currently optimized for Xiaomi Watch S5). We respect your privacy and designed the App so that all watch pairing keys, notifications, contacts, calendar events, and watchface photos stay strictly on your own device.</p>
-        <p>We do not operate any backend server that collects, stores, sells, or shares your personal information.</p>
+        <h2>1. Overview &amp; Supported Devices</h2>
+        <p><strong>VelaPulse</strong> (developed by <strong>TinnhLabs</strong>, package <code>com.velapulse.watch</code>) is an independent third-party companion application designed for Xiaomi Vela smartwatches, supporting <strong>Xiaomi Watch S3, Xiaomi Watch S4 (466×466), and Xiaomi Watch S5 (480×480)</strong>. VelaPulse is <strong>not affiliated with, sponsored by, or endorsed by Xiaomi Inc.</strong></p>
+        <p>We built VelaPulse with a strict local-first architecture: your watch authentication keys, health and fitness history, notifications, navigation prompts, contacts, calendar events, watch face photos, and local backups stay exclusively on your own device. We operate <strong>no backend server</strong> that collects, stores, sells, or shares your personal information.</p>
       </div>
 
       <div class="card">
-        <h2>2. Permissions &amp; Local Data Processing</h2>
-        <p>Permissions are requested only when you enable the corresponding feature, and all data is processed locally on your phone solely to communicate with your paired Xiaomi Vela watch (such as Watch S5) over encrypted Bluetooth:</p>
+        <h2>2. Permissions &amp; On-Device Data Processing</h2>
+        <p>Permissions are requested only when you enable the corresponding feature, with an in-app disclosure shown before sensitive system prompts. All personal data below is processed strictly on your device to communicate directly with your paired watch over encrypted Bluetooth:</p>
         <ul>
-          <li><strong>Bluetooth / Nearby Devices:</strong> Connects directly to your paired watch to sync time, weather, notifications, live navigation maps, .bin watchfaces, and .rpk watch apps.</li>
-          <li><strong>Notification Access:</strong> Forwards alerts from your chosen apps to your watch, supports two-way dismissal, and counts unread messages locally for watchface badges.</li>
-          <li><strong>Contacts &amp; Phone State:</strong> Used locally to show caller names, sync favorite/SOS contacts, and support call rejection on the watch.</li>
-          <li><strong>Calendar:</strong> Reads upcoming events locally to sync them to your watch.</li>
-          <li><strong>Photos &amp; On-Device AI:</strong> Processes images locally (including on-device ML Kit face detection) to build custom .bin watchfaces.</li>
-          <li><strong>Mi Fitness Log (.zip):</strong> Imported locally once to extract your own watch Bluetooth authentication key, stored privately on your phone.</li>
+          <li><strong>Bluetooth &amp; Nearby Devices (<code>BLUETOOTH_CONNECT</code>, <code>BLUETOOTH_ADVERTISE</code>, <code>FOREGROUND_SERVICE_CONNECTED_DEVICE</code>):</strong> Maintains a persistent, direct encrypted SPP/BLE companion link to your paired watch for syncing time, weather, notifications, live navigation maps, health data, <code>.bin</code> watch faces, and <code>.rpk</code> watch apps.</li>
+          <li><strong>Precise &amp; Approximate Location (<code>ACCESS_FINE_LOCATION</code>, <code>ACCESS_COARSE_LOCATION</code>, <code>FOREGROUND_SERVICE_LOCATION</code>):</strong> Used strictly in the <strong>foreground</strong> while active turn-by-turn watch navigation (with optional voice TTS guidance) is running, or when you trigger current-location weather lookup. Location is <strong>never</strong> collected in the background once navigation stops.</li>
+          <li><strong>Health &amp; Fitness Data (Local-Only):</strong> Synced directly from your paired watch over local Bluetooth and stored <strong>strictly on-device</strong> (up to 30 days of steps, calories, distance, 24-hour heart rate, SpO2, stress, 14 nights of sleep stages, and 30 workout sessions with GPS tracks). You may optionally trigger a manual GPX 1.1 export/share (for example, to Strava). VelaPulse operates <strong>no cloud health server</strong> and does not upload your health data anywhere.</li>
+          <li><strong>Notification Access (<code>BIND_NOTIFICATION_LISTENER_SERVICE</code>) &amp; Do Not Disturb (<code>ACCESS_NOTIFICATION_POLICY</code>):</strong> Forwards alerts from apps you choose to your watch, supports 2-way dismiss and Quick Replies, mirrors active Google Maps / Waze turn-by-turn navigation prompts locally to your watch, counts unread messages for dynamic watch face badges, and respects phone Do Not Disturb, quiet hours, and screen-on mute rules. All notification content is processed exclusively on-device.</li>
+          <li><strong>Phone State, Call Controls &amp; Contacts (<code>READ_PHONE_STATE</code>, <code>ANSWER_PHONE_CALLS</code>, <code>READ_CONTACTS</code>):</strong> Displays caller names on your watch for incoming PSTN and VoIP calls, enables answering, rejecting, or muting the phone ringer from your watch, and syncs user-selected favorite speed-dial / Emergency SOS contacts. VelaPulse <strong>never</strong> requests or reads call logs (<code>READ_CALL_LOG</code>) and <strong>never</strong> sends SMS messages (<code>SEND_SMS</code>).</li>
+          <li><strong>Calendar (<code>READ_CALENDAR</code>):</strong> Reads upcoming 14-day calendar events locally on your phone to sync reminders to your watch calendar.</li>
+          <li><strong>Notifications &amp; Boot (<code>POST_NOTIFICATIONS</code>, <code>RECEIVE_BOOT_COMPLETED</code>):</strong> Displays the required Android foreground service status notification for active watch sync/navigation and automatically restores your watch connection after your phone reboots.</li>
+          <li><strong>Photos, On-Device AI &amp; Pairing Archive:</strong> User-selected images are processed locally on-device (including on-device ML Kit face detection) to compile custom <code>.bin</code> watch faces. A user-provided pairing log archive (<code>.zip</code>) or 32-character authentication key is read locally once to establish encrypted Bluetooth pairing and stored privately on your phone.</li>
+          <li><strong>Local Backup &amp; Restore:</strong> Optional user-initiated JSON export/import (<code>VelaPulse_Backup_*.json</code>) saves your app preferences and local health history to a file location you choose. Sensitive pairing keys and optional API keys are <strong>excluded by default</strong> unless you explicitly opt in during export.</li>
         </ul>
       </div>
 
       <div class="card">
-        <h2>3. Optional Third-Party Network Services</h2>
-        <p>Core companion features work locally over encrypted Bluetooth. Network requests are made directly over HTTPS only when you use map, weather, or billing features:</p>
+        <h2>3. Direct Third-Party Network Requests (HTTPS-Only)</h2>
+        <p>VelaPulse operates <strong>no proprietary tracking, analytics, or advertising servers</strong> and displays <strong>zero ads</strong>. All network traffic is encrypted in transit over HTTPS (<code>cleartextTrafficPermitted="false"</code>) and is initiated directly from your device only when you actively use the corresponding online feature:</p>
         <ul>
-          <li><strong>Map Tiles (OpenStreetMap / Esri / OpenFreeMap):</strong> Loaded directly over HTTPS when viewing or rendering maps for your phone and watch.</li>
-          <li><strong>Place Search &amp; Geocoding (Photon by Komoot &amp; Nominatim):</strong> Receive search queries and approximate map viewport/location bias over HTTPS only when you search for places or addresses.</li>
-          <li><strong>Turn-by-Turn Routing (OSRM):</strong> Receives origin/destination coordinates over HTTPS only when calculating a navigation route or automatic off-route rerouting.</li>
-          <li><strong>Vietmap (Optional — Vietnam Mode):</strong> Contacted only if you manually configure your own personal Vietmap API key in Settings for live traffic congestion colors and toll/ferry avoidance.</li>
-          <li><strong>Weather (Open-Meteo):</strong> When you enable GPS weather sync, approximate coordinates are sent over HTTPS to retrieve local forecasts.</li>
-          <li><strong>Subscriptions &amp; In-App Purchases (Google Play Billing):</strong> Yearly subscriptions (including the 7-day free trial) and one-time Pro upgrades are processed securely by Google Play Billing. We never see or store your payment card details.</li>
+          <li><strong>Navigation, Map Tiles &amp; Geocoding:</strong>
+            <ul>
+              <li>Routing (OSRM): <code>router.project-osrm.org</code>, <code>routing.openstreetmap.de</code> (origin/destination coordinates sent ephemerally only when computing or recalculating a route).</li>
+              <li>Place Search &amp; Geocoding: Photon (<code>photon.komoot.io</code>) and Nominatim (<code>nominatim.openstreetmap.org</code>) (search queries and approximate viewport bias sent only when you search).</li>
+              <li>Map Tiles: OpenStreetMap (<code>tile.openstreetmap.org</code>) and CARTO (<code>basemaps.cartocdn.com</code>) (loaded when viewing or rendering maps for your phone and watch).</li>
+              <li>Optional Vietmap API: Contacted only if you manually configure your own personal Vietmap API key in Settings for Vietnam traffic/routing features.</li>
+            </ul>
+          </li>
+          <li><strong>Weather &amp; Air Quality (Open-Meteo):</strong> <code>api.open-meteo.com</code>, <code>air-quality-api.open-meteo.com</code>, and <code>geocoding-api.open-meteo.com</code> receive approximate coordinates or searched city names over HTTPS only when updating weather forecasts for your watch.</li>
+          <li><strong>User-Shared Links:</strong> When you intentionally paste or share a public Google Photos album link (<code>photos.app.goo.gl</code>, <code>photos.google.com</code>, <code>lh3.googleusercontent.com</code>) to import watch face photos, or share a Google Maps short link (<code>maps.app.goo.gl</code>, <code>google.com/maps</code>) to set a navigation destination, the app fetches that user-provided URL directly over HTTPS.</li>
+          <li><strong>Payments &amp; Subscriptions (Google Play Billing):</strong> Yearly Pro subscriptions (including any eligible 7-day free trial) and one-time Pro upgrades are processed securely by Google Play Billing (<code>com.android.billingclient</code>). VelaPulse never accesses or stores your payment card details.</li>
         </ul>
       </div>
 
       <div class="card">
-        <h2>4. No Ads, No Trackers &amp; Redacted Bug Reports</h2>
-        <p>VelaPulse contains <strong>no advertisements</strong> and no third-party analytics SDKs. If you manually choose to export a bug report for support, the App automatically redacts API keys, hexadecimal encryption keys, Bluetooth MAC addresses, and phone numbers before sharing.</p>
+        <h2>4. Zero Ads, Zero Analytics, Data Retention &amp; Deletion</h2>
+        <ul>
+          <li><strong>Zero Advertising &amp; Analytics SDKs:</strong> VelaPulse contains <strong>zero advertisements</strong>, no Advertising ID usage, and no third-party analytics or crash-telemetry SDKs.</li>
+          <li><strong>No User Accounts &amp; Instant Data Erasure:</strong> VelaPulse requires <strong>no user account or login</strong> (cloud account deletion is not applicable). Because all app data is stored exclusively on your device, uninstalling VelaPulse or clearing app storage in Android Settings immediately and permanently erases all local settings, pairing keys, watch face caches, and health history.</li>
+          <li><strong>Redacted Bug Reports:</strong> If you manually export a diagnostic log for technical support, VelaPulse automatically redacts API keys, hexadecimal encryption keys, Bluetooth MAC addresses, and phone numbers before sharing.</li>
+        </ul>
       </div>
 
       <div class="card">
-        <h2>5. Disclaimer &amp; Contact</h2>
-        <p>VelaPulse is an independent third-party companion application designed for Xiaomi Vela watches (optimized for Xiaomi Watch S5) and is not affiliated with or endorsed by Xiaomi Inc.</p>
-        <p>For privacy inquiries or support, please contact: <a href="mailto:support@velapulse.app"><strong>support@velapulse.app</strong></a>.</p>
+        <h2>5. Health Disclaimer &amp; Contact</h2>
+        <p><strong>General Wellness Only:</strong> Health, activity, heart rate, SpO2, stress, and sleep metrics displayed in VelaPulse are read from your watch for general fitness and wellness tracking only. VelaPulse is <strong>not a medical device</strong> and is not intended to diagnose, treat, cure, or prevent any disease or medical condition.</p>
+        <p><strong>Trademark Notice:</strong> VelaPulse is an independent third-party companion application for Xiaomi Watch S3, Watch S4, and Watch S5 and is not affiliated with or endorsed by Xiaomi Inc.</p>
+        <p><strong>Privacy &amp; Support Contact:</strong> TinnhLabs — <a href="mailto:crystalheart1997@gmail.com"><strong>crystalheart1997@gmail.com</strong></a>.</p>
       </div>
     </main>
 
     <!-- VIETNAMESE -->
     <main id="contentVi" class="hidden">
       <div class="callout">
-        100% Xử lý cục bộ trên thiết bị · Không quảng cáo · Không thu thập dữ liệu cá nhân
+        100% Xử lý cục bộ trên thiết bị · Không quảng cáo · Không theo dõi · Không máy chủ thu thập dữ liệu
       </div>
 
       <div class="card">
-        <h2>1. Tổng quan</h2>
-        <p><strong>VelaPulse</strong> là ứng dụng đồng hành độc lập được thiết kế cho đồng hồ chạy nền tảng Xiaomi Vela (hiện tối ưu chuyên sâu cho Xiaomi Watch S5). Toàn bộ khóa kết nối đồng hồ, thông báo, danh bạ, lịch hẹn và kho ảnh mặt đồng hồ được xử lý hoàn toàn cục bộ trên điện thoại của bạn.</p>
-        <p>Chúng tôi không vận hành máy chủ thu thập, lưu trữ, bán hay chia sẻ dữ liệu cá nhân của người dùng.</p>
+        <h2>1. Tổng quan &amp; Thiết bị hỗ trợ</h2>
+        <p><strong>VelaPulse</strong> (phát triển bởi <strong>TinnhLabs</strong>, mã gói <code>com.velapulse.watch</code>) là ứng dụng đồng hành bên thứ 3 độc lập dành cho đồng hồ thông minh chạy nền tảng Xiaomi Vela, hỗ trợ <strong>Xiaomi Watch S3, Xiaomi Watch S4 (466×466) và Xiaomi Watch S5 (480×480)</strong>. VelaPulse <strong>không thuộc, không liên kết và không được bảo trợ bởi Xiaomi Inc.</strong></p>
+        <p>Ứng dụng được xây dựng theo kiến trúc cục bộ tuyệt đối: khóa kết nối đồng hồ, dữ liệu sức khỏe và tập luyện, thông báo, chỉ dẫn dẫn đường, danh bạ, sự kiện lịch, ảnh mặt đồng hồ và bản sao lưu đều được lưu và xử lý hoàn toàn trên điện thoại của bạn. Chúng tôi <strong>không vận hành máy chủ riêng</strong> để thu thập, lưu trữ, bán hay chia sẻ thông tin cá nhân của người dùng.</p>
       </div>
 
       <div class="card">
-        <h2>2. Quyền hệ thống &amp; Cách xử lý dữ liệu</h2>
-        <p>Ứng dụng chỉ yêu cầu quyền khi bạn chủ động sử dụng tính năng tương ứng và xử lý hoàn toàn cục bộ để truyền trực tiếp qua Bluetooth mã hóa tới đồng hồ Xiaomi Vela đã ghép đôi (như Watch S5):</p>
+        <h2>2. Quyền hệ thống &amp; Xử lý dữ liệu trên thiết bị</h2>
+        <p>Ứng dụng chỉ yêu cầu quyền khi bạn chủ động bật tính năng tương ứng và luôn hiển thị hộp thoại giải trình rõ ràng trước các quyền nhạy cảm. Mọi dữ liệu dưới đây chỉ được xử lý cục bộ trên thiết bị để giao tiếp trực tiếp qua Bluetooth mã hóa tới đồng hồ đã ghép đôi:</p>
         <ul>
-          <li><strong>Bluetooth / Thiết bị lân cận:</strong> Kết nối trực tiếp với đồng hồ để đồng bộ thời gian, thời tiết, thông báo, dẫn đường bản đồ, cài mặt đồng hồ .bin và ứng dụng .rpk.</li>
-          <li><strong>Truy cập thông báo:</strong> Chuyển tiếp thông báo từ các ứng dụng bạn chọn sang đồng hồ, đồng bộ đã đọc 2 chiều và đếm số tin nhắn chưa đọc cho badge mặt đồng hồ.</li>
-          <li><strong>Danh bạ &amp; Trạng thái cuộc gọi:</strong> Tra cứu cục bộ tên người gọi đến, đồng bộ danh bạ yêu thích/SOS và hỗ trợ nút từ chối cuộc gọi trên đồng hồ.</li>
-          <li><strong>Lịch (Calendar):</strong> Đọc cục bộ sự kiện sắp tới để đồng bộ sang đồng hồ.</li>
-          <li><strong>Ảnh &amp; AI trên thiết bị:</strong> Xử lý ảnh và tự nhận diện khuôn mặt ngay trên máy (ML Kit) để tạo mặt đồng hồ .bin.</li>
-          <li><strong>Tệp nhật ký Mi Fitness (.zip):</strong> Chỉ đọc cục bộ 1 lần để lấy khóa mã hóa kết nối đồng hồ của chính bạn và lưu riêng trên máy.</li>
+          <li><strong>Bluetooth &amp; Thiết bị lân cận (<code>BLUETOOTH_CONNECT</code>, <code>BLUETOOTH_ADVERTISE</code>, <code>FOREGROUND_SERVICE_CONNECTED_DEVICE</code>):</strong> Duy trì kết nối SPP/BLE mã hóa trực tiếp, ổn định với đồng hồ để đồng bộ giờ, thời tiết, thông báo, bản đồ dẫn đường, dữ liệu sức khỏe, cài mặt đồng hồ <code>.bin</code> và ứng dụng <code>.rpk</code>.</li>
+          <li><strong>Vị trí chính xác &amp; tương đối (<code>ACCESS_FINE_LOCATION</code>, <code>ACCESS_COARSE_LOCATION</code>, <code>FOREGROUND_SERVICE_LOCATION</code>):</strong> Chỉ sử dụng ở chế độ <strong>chạy nổi (foreground)</strong> khi bạn đang bật dẫn đường từng ngã rẽ sang đồng hồ (kèm tùy chọn giọng nói TTS) hoặc cập nhật thời tiết theo vị trí hiện tại. Ứng dụng <strong>không bao giờ</strong> thu thập vị trí ngầm khi phiên dẫn đường đã dừng.</li>
+          <li><strong>Dữ liệu Sức khỏe &amp; Thể chất (Chỉ lưu trên thiết bị):</strong> Đồng bộ trực tiếp từ đồng hồ qua Bluetooth nội bộ và lưu <strong>hoàn toàn trên điện thoại</strong> (tối đa 30 ngày bước chân, calo, quãng đường, nhịp tim 24h, SpO2, mức độ căng thẳng, 14 đêm phân tích giai đoạn giấc ngủ và 30 buổi tập kèm lộ trình GPS). Bạn có thể chủ động xuất/chia sẻ tệp GPX 1.1 (ví dụ sang Strava). VelaPulse <strong>không có máy chủ sức khỏe đám mây</strong> và không tải dữ liệu sức khỏe của bạn đi bất cứ đâu.</li>
+          <li><strong>Truy cập thông báo (<code>BIND_NOTIFICATION_LISTENER_SERVICE</code>) &amp; Không làm phiền (<code>ACCESS_NOTIFICATION_POLICY</code>):</strong> Chuyển tiếp thông báo từ các ứng dụng bạn chọn sang đồng hồ, đồng bộ đã đọc 2 chiều và Trả lời nhanh (Quick Replies), chiếu cục bộ chỉ dẫn rẽ trực tiếp từ Google Maps / Waze sang đồng hồ, đếm số tin nhắn chưa đọc cho badge mặt đồng hồ, đồng thời tuân thủ chế độ Không làm phiền (DND), giờ yên tĩnh và tắt thông báo khi màn hình đang bật. Mọi nội dung thông báo chỉ xử lý trên máy.</li>
+          <li><strong>Trạng thái điện thoại, Điều khiển cuộc gọi &amp; Danh bạ (<code>READ_PHONE_STATE</code>, <code>ANSWER_PHONE_CALLS</code>, <code>READ_CONTACTS</code>):</strong> Hiển thị tên người gọi đến trên đồng hồ cho cuộc gọi di động (PSTN) và VoIP, cho phép nghe máy, từ chối hoặc tắt chuông từ đồng hồ, và đồng bộ danh bạ gọi nhanh / liên hệ khẩn cấp SOS do bạn chọn. VelaPulse <strong>không bao giờ</strong> đọc lịch sử cuộc gọi (<code>READ_CALL_LOG</code>) và <strong>không bao giờ</strong> gửi tin nhắn SMS (<code>SEND_SMS</code>).</li>
+          <li><strong>Lịch (<code>READ_CALENDAR</code>):</strong> Đọc cục bộ các sự kiện trong 14 ngày tới để đồng bộ sang lịch trên đồng hồ.</li>
+          <li><strong>Thông báo dịch vụ &amp; Khởi động máy (<code>POST_NOTIFICATIONS</code>, <code>RECEIVE_BOOT_COMPLETED</code>):</strong> Hiển thị thông báo trạng thái dịch vụ chạy nổi bắt buộc của Android cho kết nối đồng hồ / dẫn đường và tự khôi phục liên kết đồng hồ sau khi điện thoại khởi động lại.</li>
+          <li><strong>Ảnh, AI trên thiết bị &amp; Tệp ghép đôi:</strong> Ảnh bạn chọn được xử lý cục bộ trên máy (gồm AI nhận diện khuôn mặt ML Kit trên thiết bị) để tạo mặt đồng hồ <code>.bin</code>. Tệp nhật ký ghép đôi (<code>.zip</code>) hoặc mã kết nối 32 ký tự do bạn cung cấp chỉ được đọc cục bộ 1 lần để thiết lập Bluetooth mã hóa và lưu riêng trên điện thoại.</li>
+          <li><strong>Sao lưu &amp; Khôi phục cục bộ:</strong> Tính năng xuất/nhập tệp JSON theo yêu cầu người dùng (<code>VelaPulse_Backup_*.json</code>) giúp sao lưu cài đặt ứng dụng và lịch sử sức khỏe ngay tại vị trí bạn chọn. Các khóa kết nối và API key nhạy cảm được <strong>loại trừ mặc định</strong> trừ khi bạn chủ động đánh dấu chọn bao gồm khi xuất.</li>
         </ul>
       </div>
 
       <div class="card">
-        <h2>3. Kết nối mạng tùy chọn tới bên thứ ba</h2>
-        <p>Các tính năng đồng hành cốt lõi hoạt động cục bộ qua Bluetooth mã hóa. Ứng dụng chỉ gửi yêu cầu mạng trực tiếp qua HTTPS khi bạn sử dụng bản đồ, thời tiết hoặc thanh toán nâng cấp:</p>
+        <h2>3. Kết nối mạng trực tiếp tới bên thứ ba (Chỉ HTTPS)</h2>
+        <p>VelaPulse <strong>không vận hành máy chủ theo dõi, phân tích hành vi hay quảng cáo</strong> và hiển thị <strong>0 quảng cáo</strong>. Mọi kết nối mạng đều được mã hóa HTTPS (<code>cleartextTrafficPermitted="false"</code>) và chỉ gửi trực tiếp từ thiết bị khi bạn chủ động dùng tính năng trực tuyến tương ứng:</p>
         <ul>
-          <li><strong>Nền bản đồ (OpenStreetMap / Esri / OpenFreeMap):</strong> Tải trực tiếp qua HTTPS khi bạn xem hoặc kết xuất bản đồ sang đồng hồ.</li>
-          <li><strong>Tìm kiếm địa điểm &amp; Địa chỉ (Photon của Komoot &amp; Nominatim):</strong> Chỉ nhận từ khóa tìm kiếm và vùng bản đồ tương đối qua HTTPS khi bạn tìm địa điểm.</li>
-          <li><strong>Dẫn đường từng ngã rẽ (OSRM):</strong> Chỉ nhận tọa độ điểm đi/điểm đến qua HTTPS khi bạn tạo lộ trình hoặc tự động tính lại tuyến khi đi lệch đường.</li>
-          <li><strong>Vietmap (Tùy chọn — Chế độ Việt Nam):</strong> Chỉ kết nối nếu bạn tự nhập Vietmap API Key cá nhân trong phần Cài đặt để bật màu mật độ giao thông và tránh trạm thu phí / phà.</li>
-          <li><strong>Thời tiết (Open-Meteo):</strong> Khi bạn chủ động bật thời tiết theo GPS, tọa độ khu vực được gửi qua HTTPS để tải dự báo thời tiết.</li>
-          <li><strong>Gói thuê bao &amp; Mua hàng trong ứng dụng (Google Play Billing):</strong> Gói thuê bao hàng năm (gồm 7 ngày dùng thử miễn phí) và các gói nâng cấp mua 1 lần được xử lý an toàn trực tiếp qua Google Play Billing. Chúng tôi không truy cập hay lưu thông tin thẻ thanh toán.</li>
+          <li><strong>Dẫn đường, Nền bản đồ &amp; Tìm kiếm địa điểm:</strong>
+            <ul>
+              <li>Định tuyến (OSRM): <code>router.project-osrm.org</code>, <code>routing.openstreetmap.de</code> (chỉ gửi tạm tọa độ điểm đi/điểm đến khi tính hoặc tính lại tuyến đường).</li>
+              <li>Tìm địa điểm &amp; Địa chỉ: Photon (<code>photon.komoot.io</code>) và Nominatim (<code>nominatim.openstreetmap.org</code>) (chỉ gửi từ khóa tìm kiếm và vùng bản đồ tương đối khi bạn tìm kiếm).</li>
+              <li>Nền bản đồ: OpenStreetMap (<code>tile.openstreetmap.org</code>) và CARTO (<code>basemaps.cartocdn.com</code>) (tải trực tiếp khi xem hoặc kết xuất bản đồ cho điện thoại và đồng hồ).</li>
+              <li>Vietmap API (Tùy chọn): Chỉ kết nối nếu bạn tự nhập Vietmap API Key cá nhân trong phần Cài đặt cho các tính năng giao thông / dẫn đường tại Việt Nam.</li>
+            </ul>
+          </li>
+          <li><strong>Thời tiết &amp; Chất lượng không khí (Open-Meteo):</strong> <code>api.open-meteo.com</code>, <code>air-quality-api.open-meteo.com</code> và <code>geocoding-api.open-meteo.com</code> chỉ nhận tọa độ khu vực hoặc tên thành phố bạn tìm kiếm qua HTTPS khi cập nhật dự báo thời tiết cho đồng hồ.</li>
+          <li><strong>Liên kết do người dùng chia sẻ:</strong> Khi bạn chủ động dán hoặc chia sẻ liên kết album Google Photos công khai (<code>photos.app.goo.gl</code>, <code>photos.google.com</code>, <code>lh3.googleusercontent.com</code>) để nhập ảnh mặt đồng hồ, hoặc chia sẻ liên kết rút gọn Google Maps (<code>maps.app.goo.gl</code>, <code>google.com/maps</code>) để chọn điểm đến, ứng dụng sẽ tải trực tiếp URL bạn cung cấp qua HTTPS.</li>
+          <li><strong>Thanh toán &amp; Gói thuê bao (Google Play Billing):</strong> Gói thuê bao Pro hàng năm (bao gồm 7 ngày dùng thử miễn phí nếu đủ điều kiện) và các gói nâng cấp mua 1 lần được xử lý an toàn bởi Google Play Billing (<code>com.android.billingclient</code>). VelaPulse không bao giờ tiếp cận hay lưu thông tin thẻ thanh toán của bạn.</li>
         </ul>
       </div>
 
       <div class="card">
-        <h2>4. Không quảng cáo &amp; Báo cáo lỗi đã che khóa bí mật</h2>
-        <p>VelaPulse hoàn toàn <strong>không chứa quảng cáo</strong> và không gắn SDK theo dõi hành vi. Nếu bạn chủ động xuất báo cáo lỗi để nhờ hỗ trợ, ứng dụng tự động ẩn toàn bộ API key, khóa mã hóa dạng hex, địa chỉ MAC Bluetooth và số điện thoại trước khi chia sẻ.</p>
+        <h2>4. Không quảng cáo, Không SDK phân tích, Lưu trữ &amp; Xóa dữ liệu</h2>
+        <ul>
+          <li><strong>0 SDK quảng cáo &amp; phân tích:</strong> VelaPulse hoàn toàn <strong>không chứa quảng cáo</strong>, không sử dụng Advertising ID và không tích hợp bất kỳ SDK theo dõi hành vi hay thống kê bên thứ ba nào.</li>
+          <li><strong>Không yêu cầu tài khoản &amp; Xóa dữ liệu tức thì:</strong> VelaPulse <strong>không sử dụng tài khoản người dùng hay đăng nhập đám mây</strong> (yêu cầu xóa tài khoản trực tuyến không áp dụng). Vì toàn bộ dữ liệu chỉ lưu cục bộ trên máy, việc gỡ cài đặt ứng dụng hoặc chọn Xóa dữ liệu trong Cài đặt Android sẽ xóa vĩnh viễn ngay lập tức mọi cài đặt, khóa kết nối, bộ nhớ đệm mặt đồng hồ và lịch sử sức khỏe.</li>
+          <li><strong>Báo cáo lỗi tự động che khóa bí mật:</strong> Nếu bạn chủ động xuất tệp nhật ký lỗi để nhờ hỗ trợ, VelaPulse sẽ tự động ẩn toàn bộ API key, khóa mã hóa dạng hex, địa chỉ MAC Bluetooth và số điện thoại trước khi chia sẻ.</li>
+        </ul>
       </div>
 
       <div class="card">
-        <h2>5. Tuyên bố miễn trừ &amp; Liên hệ</h2>
-        <p>VelaPulse là ứng dụng đồng hành bên thứ 3 độc lập thiết kế cho đồng hồ Xiaomi Vela (tối ưu cho Xiaomi Watch S5), không thuộc và không liên kết với Xiaomi Inc.</p>
-        <p>Mọi thắc mắc về quyền riêng tư hoặc hỗ trợ kỹ thuật, vui lòng liên hệ: <a href="mailto:support@velapulse.app"><strong>support@velapulse.app</strong></a>.</p>
+        <h2>5. Miễn trừ trách nhiệm y tế &amp; Liên hệ</h2>
+        <p><strong>Chỉ phục vụ theo dõi thể chất thông thường:</strong> Các chỉ số hoạt động, nhịp tim, SpO2, căng thẳng và giấc ngủ trong VelaPulse được đọc từ đồng hồ chỉ nhằm mục đích theo dõi sức khỏe và thể chất thông thường. VelaPulse <strong>không phải là thiết bị y tế</strong> và không dùng để chẩn đoán, điều trị, chữa khỏi hay phòng ngừa bất kỳ bệnh lý nào.</p>
+        <p><strong>Tuyên bố thương hiệu:</strong> VelaPulse là ứng dụng đồng hành bên thứ 3 độc lập dành cho Xiaomi Watch S3, Watch S4 và Watch S5, không liên kết và không được bảo trợ bởi Xiaomi Inc.</p>
+        <p><strong>Liên hệ về quyền riêng tư &amp; hỗ trợ:</strong> TinnhLabs — <a href="mailto:crystalheart1997@gmail.com"><strong>crystalheart1997@gmail.com</strong></a>.</p>
       </div>
     </main>
 
-    <footer>VelaPulse · com.velapulse.watch</footer>
+    <footer>VelaPulse by TinnhLabs · com.velapulse.watch</footer>
   </div>
   <script>
     function setLang(lang) {
@@ -227,8 +265,8 @@
       document.getElementById('btnVi').classList.toggle('active', isVi);
       document.getElementById('pageTitle').textContent = isVi ? 'Chính sách bảo mật — VelaPulse' : 'Privacy Policy — VelaPulse';
       document.getElementById('pageMeta').textContent = isVi
-        ? 'Gói ứng dụng: com.velapulse.watch · Hiệu lực: 07/12/2026'
-        : 'Package: com.velapulse.watch · Effective: December 7, 2026';
+        ? 'Nhà phát triển: TinnhLabs · Gói: com.velapulse.watch · Hiệu lực: Tháng 12/2026'
+        : 'Developer: TinnhLabs · Package: com.velapulse.watch · Effective: December 2026';
       document.documentElement.lang = isVi ? 'vi' : 'en';
     }
     if ((navigator.language || '').toLowerCase().startsWith('vi')) {
