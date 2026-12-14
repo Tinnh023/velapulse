@@ -1,6 +1,6 @@
 {
     "schemaVersion":  1,
-    "updatedAt":  "2026-12-14T19:02:00+07:00",
+    "updatedAt":  "2026-12-14T22:18:15+07:00",
     "games":  [
                   {
                       "id":  "vela-flap",
@@ -57,21 +57,21 @@
                   {
                       "id":  "vela-brew",
                       "packageName":  "vn.tu.vp.brew",
-                      "versionCode":  7,
-                      "versionName":  "0.7.0",
+                      "versionCode":  8,
+                      "versionName":  "0.8.0",
                       "titleVi":  "Vela Brew",
                       "titleEn":  "Vela Brew",
-                      "summaryVi":  "Rót bia thủ công 16-bit bằng núm xoay đồng hồ (Digital Crown) hoặc vuốt — căn chuẩn vạch vàng, kiểm soát bọt kem, 4 dáng ly \u0026 nhạc nền quán rượu 32s.",
-                      "summaryEn":  "16-bit retro craft beer pouring using your watch Digital Crown or touch slide — nail the golden line, tame foam physics, 4 glass types \u0026 32s tavern BGM.",
-                      "changelogVi":  "v0.7.0 (dev): Tăng hành trình núm xoay mịn gấp 3 lần (960px ~4–5%/nấc) + bộ lọc mượt van rót (mở êm, đóng ngắt tức thì) + nhịp vẽ 50 FPS; sửa triệt để lỗi tắt nhạc nền (truyền trực tiếp qua router + công tắc ♪ ngay trong ván); dọn sạch trang probe tạm.",
-                      "changelogEn":  "v0.7.0 (dev): 3x finer Digital Crown travel (960px ~4-5%/detent) + smooth valve easing (silky open, instant shutoff) + 50 FPS fluid loop; fixed BGM mute race condition + added in-game ♪ toggle; removed temporary probe page.",
+                      "summaryVi":  "Rót bia thủ công 16-bit bằng núm xoay đồng hồ (Digital Crown) hoặc vuốt — 7 dáng ly, vạch mục tiêu ngẫu nhiên 50–90%, kiểm soát bọt kem \u0026 nhạc nền quán rượu 32s.",
+                      "summaryEn":  "16-bit retro craft beer pouring using your watch Digital Crown or touch slide — 7 glass silhouettes, dynamic 50-90% customer targets, foam physics \u0026 32s tavern BGM.",
+                      "changelogVi":  "v0.8.0 (dev): Thêm 3 dáng ly 16-bit mới (tổng 7 loại: thêm Ly Bầu chân cao, Ly Ống Đức siêu nhanh, Vại Khổng Lồ đai đồng); vạch yêu cầu ngẫu nhiên 50%–90% kèm công thức tính độ kiên nhẫn luôn khả thi theo cỡ ly \u0026 tăng độ khó theo điểm; sửa thanh kiên nhẫn tụt chuẩn từ phải sang trái.",
+                      "changelogEn":  "v0.8.0 (dev): Added 3 new 16-bit glasses (7 total: Belgian Chalice, Slim Stange Flute, Giant Brass-Banded Stein); dynamic 50-90% customer target lines with mathematically feasible patience scaling by glass volume \u0026 score; fixed patience bar to drain cleanly right-to-left.",
                       "category":  "arcade",
                       "controlsVi":  "Xoay núm vật lý (S5/S4) hoặc vuốt dọc",
                       "controlsEn":  "Rotate Digital Crown (S5/S4) or vertical slide",
                       "iconUrl":  "https://cdn.jsdelivr.net/gh/Tinnh023/velapulse@main/games/icons/vela-brew-v1.png",
-                      "rpkUrl":  "https://cdn.jsdelivr.net/gh/Tinnh023/velapulse@main/games/rpk/vela-brew-v7.rpk",
-                      "sizeBytes":  173607,
-                      "sha256":  "596ad72808fa0dae622e4b76b585c0b1c944af163e306db6017b310434a90772",
+                      "rpkUrl":  "https://cdn.jsdelivr.net/gh/Tinnh023/velapulse@main/games/rpk/vela-brew-v8.rpk",
+                      "sizeBytes":  177215,
+                      "sha256":  "777db8153d62a7f6a0435ba48b899dbecb6e2ccd70b0921fc0ef1e963ebb161c",
                       "supportedModels":  [
                                               "S5",
                                               "S4",
