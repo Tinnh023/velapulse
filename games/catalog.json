@@ -1,6 +1,6 @@
 {
     "schemaVersion":  1,
-    "updatedAt":  "2026-12-14T18:55:00+07:00",
+    "updatedAt":  "2026-12-14T19:02:00+07:00",
     "games":  [
                   {
                       "id":  "vela-flap",
@@ -57,21 +57,21 @@
                   {
                       "id":  "vela-brew",
                       "packageName":  "vn.tu.vp.brew",
-                      "versionCode":  6,
-                      "versionName":  "0.6.0",
+                      "versionCode":  7,
+                      "versionName":  "0.7.0",
                       "titleVi":  "Vela Brew",
                       "titleEn":  "Vela Brew",
                       "summaryVi":  "Rót bia thủ công 16-bit bằng núm xoay đồng hồ (Digital Crown) hoặc vuốt — căn chuẩn vạch vàng, kiểm soát bọt kem, 4 dáng ly \u0026 nhạc nền quán rượu 32s.",
                       "summaryEn":  "16-bit retro craft beer pouring using your watch Digital Crown or touch slide — nail the golden line, tame foam physics, 4 glass types \u0026 32s tavern BGM.",
-                      "changelogVi":  "v0.6.0 (dev): Chuyển \u003cscroll\u003e trong suốt 300×220 ra chính giữa tâm màn hình (240,240) khớp hệt hình học pages/crown đã chạy thật, gỡ touch-handler che tâm, điều tiết vòng lặp 25ms chống nghẽn encoder \u0026 nâng cấp trang Test Núm Xoay 4 tab A/B (BASE/+BG/+LOOP/+BGM).",
-                      "changelogEn":  "v0.6.0 (dev): Centered transparent 300x220 \u003cscroll\u003e over screen center (240,240) matching verified pages/crown geometry, removed center touch blocker, paced loop to 25ms to prevent encoder starvation \u0026 added 4-tab A/B crown lab (BASE/+BG/+LOOP/+BGM).",
+                      "changelogVi":  "v0.7.0 (dev): Tăng hành trình núm xoay mịn gấp 3 lần (960px ~4–5%/nấc) + bộ lọc mượt van rót (mở êm, đóng ngắt tức thì) + nhịp vẽ 50 FPS; sửa triệt để lỗi tắt nhạc nền (truyền trực tiếp qua router + công tắc ♪ ngay trong ván); dọn sạch trang probe tạm.",
+                      "changelogEn":  "v0.7.0 (dev): 3x finer Digital Crown travel (960px ~4-5%/detent) + smooth valve easing (silky open, instant shutoff) + 50 FPS fluid loop; fixed BGM mute race condition + added in-game ♪ toggle; removed temporary probe page.",
                       "category":  "arcade",
                       "controlsVi":  "Xoay núm vật lý (S5/S4) hoặc vuốt dọc",
                       "controlsEn":  "Rotate Digital Crown (S5/S4) or vertical slide",
                       "iconUrl":  "https://cdn.jsdelivr.net/gh/Tinnh023/velapulse@main/games/icons/vela-brew-v1.png",
-                      "rpkUrl":  "https://cdn.jsdelivr.net/gh/Tinnh023/velapulse@main/games/rpk/vela-brew-v6.rpk",
-                      "sizeBytes":  176238,
-                      "sha256":  "a1b51e6560546c7d813e0e3d09945a3887e991553768d25f7e9bc90f5556f16d",
+                      "rpkUrl":  "https://cdn.jsdelivr.net/gh/Tinnh023/velapulse@main/games/rpk/vela-brew-v7.rpk",
+                      "sizeBytes":  173607,
+                      "sha256":  "596ad72808fa0dae622e4b76b585c0b1c944af163e306db6017b310434a90772",
                       "supportedModels":  [
                                               "S5",
                                               "S4",
