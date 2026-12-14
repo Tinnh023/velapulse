@@ -1,6 +1,6 @@
 {
     "schemaVersion":  1,
-    "updatedAt":  "2026-12-14T17:01:51+07:00",
+    "updatedAt":  "2026-12-14T17:32:49+07:00",
     "games":  [
                   {
                       "id":  "vela-flap",
@@ -46,6 +46,32 @@
                       "rpkUrl":  "https://cdn.jsdelivr.net/gh/Tinnh023/velapulse@main/games/rpk/vela-2048-v2.rpk",
                       "sizeBytes":  150930,
                       "sha256":  "e03db9d70862e600a5ea05234d56d33e28169e87e0b86a55d532f7c63d4a1952",
+                      "supportedModels":  [
+                                              "S5",
+                                              "S4",
+                                              "S3"
+                                          ],
+                      "minPlatformVersion":  1000,
+                      "isPro":  false
+                  },
+                  {
+                      "id":  "vela-brew",
+                      "packageName":  "vn.tu.vp.brew",
+                      "versionCode":  1,
+                      "versionName":  "1.0.0",
+                      "titleVi":  "Vela Brew",
+                      "titleEn":  "Vela Brew",
+                      "summaryVi":  "Rót bia thủ công 16-bit bằng núm xoay đồng hồ (Digital Crown) hoặc vuốt — căn chuẩn vạch vàng, kiểm soát bọt kem, 4 dáng ly \u0026 nhạc nền quán rượu 32s.",
+                      "summaryEn":  "16-bit retro craft beer pouring using your watch Digital Crown or touch slide — nail the golden line, tame foam physics, 4 glass types \u0026 32s tavern BGM.",
+                      "changelogVi":  "v1.0.0: Ra mắt game rót bia 16-bit hỗ trợ núm xoay Watch S5/S4 \u0026 vuốt cảm ứng (Watch S3), 4 dáng ly, vật lý bọt lắng/rót bù, luật 3 Tim + combo \u0026 nhạc nền quán rượu chiptune 32s liền mạch.",
+                      "changelogEn":  "v1.0.0: Launch release with Watch S5/S4 Digital Crown + touch-drag support (Watch S3), 4 craft glasses, foam settling \u0026 top-off physics, 3-heart combo mode \u0026 seamless 32s tavern chiptune BGM.",
+                      "category":  "arcade",
+                      "controlsVi":  "Xoay núm vật lý (S5/S4) hoặc vuốt dọc",
+                      "controlsEn":  "Rotate Digital Crown (S5/S4) or vertical slide",
+                      "iconUrl":  "https://cdn.jsdelivr.net/gh/Tinnh023/velapulse@main/games/icons/vela-brew-v1.png",
+                      "rpkUrl":  "https://cdn.jsdelivr.net/gh/Tinnh023/velapulse@main/games/rpk/vela-brew-v1.rpk",
+                      "sizeBytes":  167565,
+                      "sha256":  "a01f4f64d7e6b6af25e2e6e4912176a0f54dbb569f8a56246c7f0dec8232f7b9",
                       "supportedModels":  [
                                               "S5",
                                               "S4",
