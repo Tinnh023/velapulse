@@ -1,6 +1,6 @@
 {
     "schemaVersion":  1,
-    "updatedAt":  "2026-12-14T18:31:31+07:00",
+    "updatedAt":  "2026-12-14T18:43:30+07:00",
     "games":  [
                   {
                       "id":  "vela-flap",
@@ -57,21 +57,21 @@
                   {
                       "id":  "vela-brew",
                       "packageName":  "vn.tu.vp.brew",
-                      "versionCode":  3,
-                      "versionName":  "0.3.0",
+                      "versionCode":  4,
+                      "versionName":  "0.4.0",
                       "titleVi":  "Vela Brew",
                       "titleEn":  "Vela Brew",
                       "summaryVi":  "Rót bia thủ công 16-bit bằng núm xoay đồng hồ (Digital Crown) hoặc vuốt — căn chuẩn vạch vàng, kiểm soát bọt kem, 4 dáng ly \u0026 nhạc nền quán rượu 32s.",
                       "summaryEn":  "16-bit retro craft beer pouring using your watch Digital Crown or touch slide — nail the golden line, tame foam physics, 4 glass types \u0026 32s tavern BGM.",
-                      "changelogVi":  "v0.3.0 (dev): Áp dụng chuẩn Núm Xoay Watch S5 đã kiểm chứng (\u003clist\u003e luồng thường, mount mới khi PLAYING + focus trễ 80ms sau overlay, dải cuộn 0..320px chuẩn khớp từng nấc xoay!).",
-                      "changelogEn":  "v0.3.0 (dev): Applied verified Watch S5 Digital Crown invariant (normal-flow \u003clist\u003e mounted fresh on PLAYING + 80ms delayed focus after overlay unmount, calibrated 0..320px scrollY travel).",
+                      "changelogVi":  "v0.4.0 (dev): Sửa dứt điểm mất focus núm xoay — đổi nút bắt đầu/giao sang onclick (tránh touchend cướp focus), thêm focusable trên .root, chuyển sang \u003cscroll\u003e luồng thường (576px -\u003e 320px mượt) \u0026 focus sau 120ms.",
+                      "changelogEn":  "v0.4.0 (dev): Fixed crown focus steal — switched start/serve buttons from ontouchstart to onclick, added focusable on .root, switched to normal-flow \u003cscroll\u003e (576px -\u003e 320px travel) \u0026 120ms delayed focus.",
                       "category":  "arcade",
                       "controlsVi":  "Xoay núm vật lý (S5/S4) hoặc vuốt dọc",
                       "controlsEn":  "Rotate Digital Crown (S5/S4) or vertical slide",
                       "iconUrl":  "https://cdn.jsdelivr.net/gh/Tinnh023/velapulse@main/games/icons/vela-brew-v1.png",
-                      "rpkUrl":  "https://cdn.jsdelivr.net/gh/Tinnh023/velapulse@main/games/rpk/vela-brew-v3.rpk",
-                      "sizeBytes":  170509,
-                      "sha256":  "e90c3f33685f7ac0ff10595cd060d5f6ea204dd63dd7493b3318033f6f649ca3",
+                      "rpkUrl":  "https://cdn.jsdelivr.net/gh/Tinnh023/velapulse@main/games/rpk/vela-brew-v4.rpk",
+                      "sizeBytes":  170518,
+                      "sha256":  "506ba4eb7291c768e112d7016f3c092071d1a4d7780344db68c260bb4049d64a",
                       "supportedModels":  [
                                               "S5",
                                               "S4",
