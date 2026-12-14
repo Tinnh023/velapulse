@@ -1,50 +1,58 @@
 {
-  "schemaVersion": 1,
-  "updatedAt": "2026-12-14T14:50:00+07:00",
-  "games": [
-    {
-      "id": "vela-flap",
-      "packageName": "vn.tu.vp.flap",
-      "versionCode": 1,
-      "versionName": "1.0.0",
-      "titleVi": "Vela Flap",
-      "titleEn": "Vela Flap",
-      "summaryVi": "Bay qua khe ống trực tiếp trên Watch (0ms trễ) — chạm màn hình hoặc bật lắc cổ tay 60Hz nội bộ.",
-      "summaryEn": "Zero-lag native Flappy Bird on your watch — tap screen or toggle on-watch 60Hz wrist flick.",
-      "changelogVi": "v1.0.0: Chạy native 30 FPS trên AMOLED tròn, hỗ trợ chạm + lắc cổ tay 60Hz, huy chương & lưu kỷ lục.",
-      "changelogEn": "v1.0.0: Native 30 FPS on circular AMOLED, tap + optional 60Hz wrist-flick control, medals & local best score.",
-      "category": "arcade",
-      "controlsVi": "Chạm màn hình hoặc lắc cổ tay 60Hz",
-      "controlsEn": "Tap screen or 60Hz wrist flick",
-      "iconUrl": "https://cdn.jsdelivr.net/gh/Tinnh023/velapulse@main/games/icons/vela-flap.png",
-      "rpkUrl": "https://cdn.jsdelivr.net/gh/Tinnh023/velapulse@main/games/rpk/vela-flap.rpk",
-      "sizeBytes": 29463,
-      "sha256": "ef006caa77ab6e550a7a2817f50709d9261339832862d0c1666fa0a6e2aff470",
-      "supportedModels": ["S5", "S4", "S3"],
-      "minPlatformVersion": 1200,
-      "isPro": false
-    },
-    {
-      "id": "vela-2048",
-      "packageName": "vn.tu.vp.g2048",
-      "versionCode": 1,
-      "versionName": "1.0.0",
-      "titleVi": "Vela 2048",
-      "titleEn": "Vela 2048",
-      "summaryVi": "Ghép ô số 2048 chuẩn mặt tròn — vuốt 4 chiều mượt, hoàn tác 1 bước, rung phản hồi & tự lưu ván.",
-      "summaryEn": "Circular-safe 2048 puzzle on your wrist — crisp 4-way swipes, 1-step undo, haptics & auto-resume.",
-      "changelogVi": "v1.0.0: Bàn cờ 4×4 vừa khít mặt tròn 480/466px, tự lưu ván chơi, hoàn tác & chống bấm nhầm ván mới.",
-      "changelogEn": "v1.0.0: Circular-safe 4x4 board for 480/466px dials, auto-save resume, undo & tap-confirm new game.",
-      "category": "puzzle",
-      "controlsVi": "Vuốt 4 hướng để ghép ô số",
-      "controlsEn": "Swipe 4 directions to merge tiles",
-      "iconUrl": "https://cdn.jsdelivr.net/gh/Tinnh023/velapulse@main/games/icons/vela-2048.png",
-      "rpkUrl": "https://cdn.jsdelivr.net/gh/Tinnh023/velapulse@main/games/rpk/vela-2048.rpk",
-      "sizeBytes": 37804,
-      "sha256": "39a8ca46e286396fbc58b2b3812f59c7a086c5bb12ac97ef9c7f483ac1f0b84e",
-      "supportedModels": ["S5", "S4", "S3"],
-      "minPlatformVersion": 1200,
-      "isPro": false
-    }
-  ]
+    "schemaVersion":  1,
+    "updatedAt":  "2026-12-14T15:14:39+07:00",
+    "games":  [
+                  {
+                      "id":  "vela-flap",
+                      "packageName":  "vn.tu.vp.flap",
+                      "versionCode":  2,
+                      "versionName":  "1.1.0",
+                      "titleVi":  "Vela Flap",
+                      "titleEn":  "Vela Flap",
+                      "summaryVi":  "Bay qua khe ống trực tiếp trên Watch (0ms trễ) — chạm màn hình hoặc bật lắc cổ tay 60Hz nội bộ.",
+                      "summaryEn":  "Zero-lag native Flappy Bird on your watch — tap screen or toggle on-watch 60Hz wrist flick.",
+                      "changelogVi":  "v1.1.0: Tăng mạnh FPS gấp 3–4× trên Watch S5 (bỏ xoay transform CPU, giảm DOM ống 36→4, bỏ nền overdraw, chỉ cập nhật 3 biến tọa độ/frame \u0026 tự nhịp setTimeout).",
+                      "changelogEn":  "v1.1.0: 3-4x higher FPS on Watch S5 (removed CPU transform rotation, flattened pipes 36-\u003e4 divs, zero background overdraw, 3-scalar dirty diffing \u0026 self-paced frame loop).",
+                      "category":  "arcade",
+                      "controlsVi":  "Chạm màn hình hoặc lắc cổ tay 60Hz",
+                      "controlsEn":  "Tap screen or 60Hz wrist flick",
+                      "iconUrl":  "https://cdn.jsdelivr.net/gh/Tinnh023/velapulse@main/games/icons/vela-flap.png",
+                      "rpkUrl":  "https://cdn.jsdelivr.net/gh/Tinnh023/velapulse@main/games/rpk/vela-flap-v2.rpk",
+                      "sizeBytes":  29095,
+                      "sha256":  "910e1685b8b395253caa330d5a513645c3452f2b965a210f4d024391b1c53e36",
+                      "supportedModels":  [
+                                              "S5",
+                                              "S4",
+                                              "S3"
+                                          ],
+                      "minPlatformVersion":  1200,
+                      "isPro":  false
+                  },
+                  {
+                      "id":  "vela-2048",
+                      "packageName":  "vn.tu.vp.g2048",
+                      "versionCode":  1,
+                      "versionName":  "1.0.0",
+                      "titleVi":  "Vela 2048",
+                      "titleEn":  "Vela 2048",
+                      "summaryVi":  "Ghép ô số 2048 chuẩn mặt tròn — vuốt 4 chiều mượt, hoàn tác 1 bước, rung phản hồi \u0026 tự lưu ván.",
+                      "summaryEn":  "Circular-safe 2048 puzzle on your wrist — crisp 4-way swipes, 1-step undo, haptics \u0026 auto-resume.",
+                      "changelogVi":  "v1.0.0: Bàn cờ 4×4 vừa khít mặt tròn 480/466px, tự lưu ván chơi, hoàn tác \u0026 chống bấm nhầm ván mới.",
+                      "changelogEn":  "v1.0.0: Circular-safe 4x4 board for 480/466px dials, auto-save resume, undo \u0026 tap-confirm new game.",
+                      "category":  "puzzle",
+                      "controlsVi":  "Vuốt 4 hướng để ghép ô số",
+                      "controlsEn":  "Swipe 4 directions to merge tiles",
+                      "iconUrl":  "https://cdn.jsdelivr.net/gh/Tinnh023/velapulse@main/games/icons/vela-2048.png",
+                      "rpkUrl":  "https://cdn.jsdelivr.net/gh/Tinnh023/velapulse@main/games/rpk/vela-2048-v1.rpk",
+                      "sizeBytes":  37801,
+                      "sha256":  "6bf886f41651771eb621160f47b011eb2ed559904bdad27277324ff73dd07ada",
+                      "supportedModels":  [
+                                              "S5",
+                                              "S4",
+                                              "S3"
+                                          ],
+                      "minPlatformVersion":  1200,
+                      "isPro":  false
+                  }
+              ]
 }
