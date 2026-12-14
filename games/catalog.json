@@ -1,6 +1,6 @@
 {
     "schemaVersion":  1,
-    "updatedAt":  "2026-12-14T18:47:54+07:00",
+    "updatedAt":  "2026-12-14T18:55:00+07:00",
     "games":  [
                   {
                       "id":  "vela-flap",
@@ -57,21 +57,21 @@
                   {
                       "id":  "vela-brew",
                       "packageName":  "vn.tu.vp.brew",
-                      "versionCode":  5,
-                      "versionName":  "0.5.0",
+                      "versionCode":  6,
+                      "versionName":  "0.6.0",
                       "titleVi":  "Vela Brew",
                       "titleEn":  "Vela Brew",
                       "summaryVi":  "Rót bia thủ công 16-bit bằng núm xoay đồng hồ (Digital Crown) hoặc vuốt — căn chuẩn vạch vàng, kiểm soát bọt kem, 4 dáng ly \u0026 nhạc nền quán rượu 32s.",
                       "summaryEn":  "16-bit retro craft beer pouring using your watch Digital Crown or touch slide — nail the golden line, tame foam physics, 4 glass types \u0026 32s tavern BGM.",
-                      "changelogVi":  "v0.5.0 (dev): Tách riêng trang chơi pages/play (y hệt vòng đời pages/crown đã chạy S:107!) — \u003cscroll\u003e luôn tồn tại ngay từ onInit() không bị lớp READY che, tự nhận focus Digital Crown khi mở trang.",
-                      "changelogEn":  "v0.5.0 (dev): Split dedicated pages/play gameplay route (exact same lifecycle as verified pages/crown!) — \u003cscroll\u003e always mounted at onInit() with zero READY overlay blocking LVGL encoder registration.",
+                      "changelogVi":  "v0.6.0 (dev): Chuyển \u003cscroll\u003e trong suốt 300×220 ra chính giữa tâm màn hình (240,240) khớp hệt hình học pages/crown đã chạy thật, gỡ touch-handler che tâm, điều tiết vòng lặp 25ms chống nghẽn encoder \u0026 nâng cấp trang Test Núm Xoay 4 tab A/B (BASE/+BG/+LOOP/+BGM).",
+                      "changelogEn":  "v0.6.0 (dev): Centered transparent 300x220 \u003cscroll\u003e over screen center (240,240) matching verified pages/crown geometry, removed center touch blocker, paced loop to 25ms to prevent encoder starvation \u0026 added 4-tab A/B crown lab (BASE/+BG/+LOOP/+BGM).",
                       "category":  "arcade",
                       "controlsVi":  "Xoay núm vật lý (S5/S4) hoặc vuốt dọc",
                       "controlsEn":  "Rotate Digital Crown (S5/S4) or vertical slide",
                       "iconUrl":  "https://cdn.jsdelivr.net/gh/Tinnh023/velapulse@main/games/icons/vela-brew-v1.png",
-                      "rpkUrl":  "https://cdn.jsdelivr.net/gh/Tinnh023/velapulse@main/games/rpk/vela-brew-v5.rpk",
-                      "sizeBytes":  176133,
-                      "sha256":  "737ab256be217e3f263a2a943f95338dcd654794f97d9dba351ff4e95579bc42",
+                      "rpkUrl":  "https://cdn.jsdelivr.net/gh/Tinnh023/velapulse@main/games/rpk/vela-brew-v6.rpk",
+                      "sizeBytes":  176238,
+                      "sha256":  "a1b51e6560546c7d813e0e3d09945a3887e991553768d25f7e9bc90f5556f16d",
                       "supportedModels":  [
                                               "S5",
                                               "S4",
