@@ -1,6 +1,6 @@
 {
     "schemaVersion":  1,
-    "updatedAt":  "2026-12-15T09:26:00+07:00",
+    "updatedAt":  "2026-12-15T09:38:00+07:00",
     "games":  [
                   {
                       "id":  "vela-flap",
@@ -83,21 +83,21 @@
                   {
                       "id":  "vela-cast",
                       "packageName":  "vn.tu.vp.cast",
-                      "versionCode":  2,
-                      "versionName":  "0.2.0",
+                      "versionCode":  3,
+                      "versionName":  "0.3.0",
                       "titleVi":  "Vela Cast",
                       "titleEn":  "Vela Cast",
-                      "summaryVi":  "Câu cá máy quay 16-bit bằng núm xoay 360° — giằng co kịch tính với lực căng dây, cá giả rỉa mồi, săn trọn 12 loài cá \u0026 nhạc nền bến cảng 32s.",
-                      "summaryEn":  "16-bit crank-reel fishing on your watch — intense tug-of-war line tension, fake nibbles, 12 fierce species \u0026 seamless 32s harbor BGM.",
-                      "changelogVi":  "v0.2.0 (dev): Cân bằng lại độ khó kịch tính hơn hẳn — mọi loài cá (kể cả ★) đều buộc giằng co nhiều nhịp Vùng vẫy + cú giật căng dây đột ngột; xoay quá đà lúc cá mệt cũng làm nóng dây; rút ngắn thời gian đớp (1.28s→0.85s) + thêm cá rỉa mồi giả; hiện số sao độ hiếm ngay trong ván \u0026 mở khóa cá lớn nhanh hơn.",
-                      "changelogEn":  "v0.2.0 (dev): Major arcade difficulty rebalance — every fish forces real multi-phase tug-of-war with sudden lunge tension shocks; overspinning heats line even while calm; tighter 1.28s→0.85s strike window + fake nibbles; live rarity stars HUD \u0026 faster big-fish unlocks.",
+                      "summaryVi":  "Câu cá máy quay 16-bit bằng núm xoay 360° — nhân vật cần thủ trên cầu gỗ, dây câu cong-căng đổi màu theo lực kéo, 12 loài cá \u0026 nhạc nền 32s.",
+                      "summaryEn":  "16-bit crank-reel fishing on your watch — pixel fisherman on the pier, dynamic slack-to-taut glowing fishing line, 12 species \u0026 seamless 32s harbor BGM.",
+                      "changelogVi":  "v0.3.0 (dev): Thêm nhân vật cần thủ 16-bit đội nón rơm ngồi cầu gỗ (3 dáng Chờ / Kéo / Gồng đổ mồ hôi) + dây câu động 8 đốt nối từ đầu cần tới phao/cá (võng mềm lúc chùng, căng thẳng rung đỏ lúc sắp đứt); cân chỉnh độ khó điểm ngọt vừa tay (cảnh báo trước 0.50s + 0.25s giảm chấn quán tính núm xoay chống đứt dây oan + phanh núm cực nhanh).",
+                      "changelogEn":  "v0.3.0 (dev): Added 16-bit straw-hat pixel fisherman on the pier (3 poses: Idle / Reeling / Bracing with sweat) + live 8-segment dynamic fishing line (slack curve to red-hot vibrating taut line); tuned Goldilocks difficulty (0.50s pre-warning + 0.25s crown inertia grace against unfair snaps + crisp brake).",
                       "category":  "arcade",
                       "controlsVi":  "Xoay núm 360° quay máy câu (S5/S4) hoặc vuốt dọc",
                       "controlsEn":  "Spin Digital Crown 360° to reel (S5/S4) or vertical slide",
                       "iconUrl":  "https://cdn.jsdelivr.net/gh/Tinnh023/velapulse@main/games/icons/vela-cast-v1.png",
-                      "rpkUrl":  "https://cdn.jsdelivr.net/gh/Tinnh023/velapulse@main/games/rpk/vela-cast-v2.rpk",
-                      "sizeBytes":  186703,
-                      "sha256":  "f6613a1e7d3f164c42f5d96ceb2d15587f3977d3c47f00e3e171c7a5283d6521",
+                      "rpkUrl":  "https://cdn.jsdelivr.net/gh/Tinnh023/velapulse@main/games/rpk/vela-cast-v3.rpk",
+                      "sizeBytes":  190518,
+                      "sha256":  "af216e184d06181522f78da8d193582f9cbfb20087fa20de18d4a9d6b764b66f",
                       "supportedModels":  [
                                               "S5",
                                               "S4",
