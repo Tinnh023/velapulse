@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-15T15:43:55Z",
+  "updatedAt": "2026-12-15T16:05:29Z",
   "games": [
     {
       "id": "vela-flap",
@@ -57,21 +57,21 @@
     {
       "id": "vela-brew",
       "packageName": "vn.tu.vp.brew",
-      "versionCode": 13,
-      "versionName": "1.1.1",
+      "versionCode": 14,
+      "versionName": "1.1.2",
       "titleVi": "Vela Brew",
       "titleEn": "Vela Brew",
-      "summaryVi": "Rót bia thủ công 16-bit bằng núm xoay đồng hồ — 30 khách hàng động vật chibi động 50 FPS với 6 tính cách & phản ứng riêng cho từng kết quả rót, 7 dáng ly, mục tiêu 50–90% & nhạc quán rượu 32s.",
-      "summaryEn": "16-bit craft beer pouring with Digital Crown — 30 lively animated chibi animal patrons across 6 personalities with unique pour reactions, 7 glass styles, 50-90% targets & 32s tavern BGM.",
-      "changelogVi": "v1.1.1: Vẽ lại trọn bộ 30 khách hàng động vật tỷ lệ chibi đầu to–thân gọn (60 frame a/b động 50 FPS + bước vào quầy, nhún thở, vẫy tay), thêm phản ứng cơ thể & câu thoại riêng cho 6 tính cách theo từng kết quả rót bia, đổi nền bg_tavern.png & ẩn thanh cuộn dọc <scroll> ra ngoài viền.",
-      "changelogEn": "v1.1.1: Redesigned all 30 animal patrons with charming chibi proportions (60 animated a/b frames at 50 FPS + walk-in, idle bob & paw waves), added 6-personality custom physical reactions & quotes per pour result, cache-busted bg_tavern.png & pushed <scroll> scrollbar off-bezel.",
+      "summaryVi": "Rót bia thủ công 16-bit bằng núm xoay đồng hồ — 30 khách hàng động vật chibi động 50 FPS với 3 biểu cảm thực (Bình tĩnh / Vui mừng / Giận dữ) & 6 tính cách phản ứng riêng, 7 dáng ly, mục tiêu 50–90% & nhạc quán rượu 32s.",
+      "summaryEn": "16-bit craft beer pouring with Digital Crown — 30 animated chibi animal patrons with 3 live facial expressions (Calm / Happy / Angry) & 6 unique reaction personalities, 7 glass styles, 50-90% targets & 32s tavern BGM.",
+      "changelogVi": "v1.1.2: Sửa triệt để nút Giao ly 100% nhạy trên mọi nhân vật (đổi sang ontouchstart, bỏ gắn/gỡ DOM khi đang rót & tách hẳn vùng chạm), nâng cấp đủ 3 biểu cảm riêng (Bình tĩnh / Vui vẻ vẫy tay / Giận dữ cau mày đập quầy — 90 sprite) cho cả 30 loài & dời bảng kết quả sang phải không che mặt khách.",
+      "changelogEn": "v1.1.2: Fixed Serve button 100% touch reliability across all patrons (instant ontouchstart, zero gameplay DOM reflows & clean hit separation), upgraded all 30 patrons to 3 distinct facial expressions (Calm / Happy Wave / Angry Bar-Slam — 90 sprites) & shifted result banner right so patron faces stay 100% unobstructed.",
       "category": "arcade",
       "controlsVi": "Xoay núm vật lý (S5/S4) hoặc vuốt dọc",
       "controlsEn": "Rotate Digital Crown (S5/S4) or vertical slide",
       "iconUrl": "https://cdn.jsdelivr.net/gh/Tinnh023/velapulse@main/games/icons/vela-brew-v10.png",
       "rpkUrl": "",
-      "sizeBytes": 363514,
-      "sha256": "a787ea86d9a3eb551716257c119003f50c616da7aeb0e3654ebaee8c579cf0e1",
+      "sizeBytes": 452731,
+      "sha256": "78fd0b1cbf3a178329fd4c3ee6f0395269e7ad977261c1c7bf019a6c389352b7",
       "supportedModels": [
         "S5",
         "S4",
