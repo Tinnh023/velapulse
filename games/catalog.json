@@ -82,7 +82,7 @@
             "pricingModel": "paid",
             "productId": "vp_game_vela_brew",
             "fallbackPriceVi": "19.000đ",
-            "fallbackPriceEn": ".99",
+            "fallbackPriceEn": "$0.99",
             "downloadEndpoint": "https://velapulse-games.tinnh.io.vn/v1/games/download"
         },
         {
