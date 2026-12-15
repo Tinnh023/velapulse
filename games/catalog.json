@@ -1,6 +1,6 @@
 {
     "schemaVersion":  1,
-    "updatedAt":  "2026-12-14T23:18:00+07:00",
+    "updatedAt":  "2026-12-15T09:26:00+07:00",
     "games":  [
                   {
                       "id":  "vela-flap",
@@ -83,21 +83,21 @@
                   {
                       "id":  "vela-cast",
                       "packageName":  "vn.tu.vp.cast",
-                      "versionCode":  1,
-                      "versionName":  "0.1.0",
+                      "versionCode":  2,
+                      "versionName":  "0.2.0",
                       "titleVi":  "Vela Cast",
                       "titleEn":  "Vela Cast",
-                      "summaryVi":  "Câu cá máy quay 16-bit bằng núm xoay 360° — nhấp nhả giữ lực dây khi cá vùng vẫy, săn trọn bộ sưu tập 12 loài cá \u0026 nhạc nền bến cảng 32s.",
-                      "summaryEn":  "16-bit crank-reel fishing on your watch — spin the Digital Crown 360° to reel in calm bursts, ease off when fish fight, collect all 12 species \u0026 enjoy 32s harbor BGM.",
-                      "changelogVi":  "v0.1.0 (dev): Ra mắt game câu cá máy quay 16-bit chuẩn Núm Vặn 360° vô hạn (tự hỗ trợ vuốt dọc trên Watch S3) — mặt hồ nhìn từ trên xuống, phao đớp rung \u003c5ms, vật lý lực căng dây Mệt/Vùng vẫy, 12 loài cá Việt Nam (từ Cá Diếc đến Cá Mập Rạn \u0026 Cá Rồng Vàng), sổ Bộ Sưu Tập \u0026 nhạc nền 32s liền mạch.",
-                      "changelogEn":  "v0.1.0 (dev): First release of 16-bit crank-reel fishing with infinite 360-deg Digital Crown reeling (plus Watch S3 touch fallback) — top-down sunlit lake, \u003c5ms bite haptics, calm/fight line-tension physics, 12 collectable species with encyclopedia \u0026 seamless 32s harbor BGM.",
+                      "summaryVi":  "Câu cá máy quay 16-bit bằng núm xoay 360° — giằng co kịch tính với lực căng dây, cá giả rỉa mồi, săn trọn 12 loài cá \u0026 nhạc nền bến cảng 32s.",
+                      "summaryEn":  "16-bit crank-reel fishing on your watch — intense tug-of-war line tension, fake nibbles, 12 fierce species \u0026 seamless 32s harbor BGM.",
+                      "changelogVi":  "v0.2.0 (dev): Cân bằng lại độ khó kịch tính hơn hẳn — mọi loài cá (kể cả ★) đều buộc giằng co nhiều nhịp Vùng vẫy + cú giật căng dây đột ngột; xoay quá đà lúc cá mệt cũng làm nóng dây; rút ngắn thời gian đớp (1.28s→0.85s) + thêm cá rỉa mồi giả; hiện số sao độ hiếm ngay trong ván \u0026 mở khóa cá lớn nhanh hơn.",
+                      "changelogEn":  "v0.2.0 (dev): Major arcade difficulty rebalance — every fish forces real multi-phase tug-of-war with sudden lunge tension shocks; overspinning heats line even while calm; tighter 1.28s→0.85s strike window + fake nibbles; live rarity stars HUD \u0026 faster big-fish unlocks.",
                       "category":  "arcade",
                       "controlsVi":  "Xoay núm 360° quay máy câu (S5/S4) hoặc vuốt dọc",
                       "controlsEn":  "Spin Digital Crown 360° to reel (S5/S4) or vertical slide",
                       "iconUrl":  "https://cdn.jsdelivr.net/gh/Tinnh023/velapulse@main/games/icons/vela-cast-v1.png",
-                      "rpkUrl":  "https://cdn.jsdelivr.net/gh/Tinnh023/velapulse@main/games/rpk/vela-cast-v1.rpk",
-                      "sizeBytes":  185759,
-                      "sha256":  "40aaeaa6fe479d51d5aa2de01cbf7695acaaf26a83f0ee0850e15c9e46c5fcaa",
+                      "rpkUrl":  "https://cdn.jsdelivr.net/gh/Tinnh023/velapulse@main/games/rpk/vela-cast-v2.rpk",
+                      "sizeBytes":  186703,
+                      "sha256":  "f6613a1e7d3f164c42f5d96ceb2d15587f3977d3c47f00e3e171c7a5283d6521",
                       "supportedModels":  [
                                               "S5",
                                               "S4",
