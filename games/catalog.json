@@ -1,6 +1,6 @@
 {
     "schemaVersion":  1,
-    "updatedAt":  "2026-12-15T21:07:29+07:00",
+    "updatedAt":  "2026-12-15T21:25:57+07:00",
     "games":  [
                   {
                       "id":  "vela-flap",
@@ -57,21 +57,21 @@
                   {
                       "id":  "vela-brew",
                       "packageName":  "vn.tu.vp.brew",
-                      "versionCode":  11,
-                      "versionName":  "1.0.1",
+                      "versionCode":  12,
+                      "versionName":  "1.1.0",
                       "titleVi":  "Vela Brew",
                       "titleEn":  "Vela Brew",
-                      "summaryVi":  "Rót bia thủ công 16-bit bằng núm xoay đồng hồ (Digital Crown) hoặc vuốt — 7 dáng ly, vạch mục tiêu ngẫu nhiên 50–90%, kiểm soát bọt kem \u0026 nhạc nền quán rượu 32s.",
-                      "summaryEn":  "16-bit retro craft beer pouring using your watch Digital Crown or touch slide — 7 glass silhouettes, dynamic 50-90% customer targets, foam physics \u0026 32s tavern BGM.",
-                      "changelogVi":  "v1.0.1: Gỡ thanh tốc độ bên phải (kèm nền gỗ liền mạch) để người chơi quan sát trực tiếp góc tay gạt, dòng bia và lớp bọt kem tự nhiên như thật.",
-                      "changelogEn":  "v1.0.1: Removed the right-side speed gauge (with clean tavern wood backdrop) so players read tap handle angle, beer stream width, and rising foam purely by eye.",
+                      "summaryVi":  "Rót bia thủ công 16-bit bằng núm xoay đồng hồ — phục vụ 30 khách hàng động vật với 6 tính cách khác nhau, 7 dáng ly, vạch mục tiêu 50–90% \u0026 nhạc nền quán rượu 32s.",
+                      "summaryEn":  "16-bit craft beer pouring with Digital Crown — serve 30 unique animal patrons across 6 distinct personalities, 7 glass styles, 50-90% customer targets \u0026 32s tavern BGM.",
+                      "changelogVi":  "v1.1.0: Đại tu không gian quán rượu — gỡ sạch toàn bộ khung thừa \u0026 thanh tốc độ, dời chỉ số không khung gọn đẹp sang bên phải, và bổ sung trọn bộ 30 khách hàng động vật 16-bit cao 70% màn hình bên trái cốc bia với 6 tính cách thực chiến (Điềm Đạm, Nóng Tính, Sành Điệu, Mê Bọt, Đô Khỏe, Quý Tộc).",
+                      "changelogEn":  "v1.1.0: Full tavern layout overhaul — removed all clutter frames \u0026 speed gauge, moved clean frameless stats to the right, and added 30 tall (70% height) 16-bit animal patrons on the left across 6 gameplay personalities (Chill, Fiery, Picky, Foamy, Heavy, Royal).",
                       "category":  "arcade",
                       "controlsVi":  "Xoay núm vật lý (S5/S4) hoặc vuốt dọc",
                       "controlsEn":  "Rotate Digital Crown (S5/S4) or vertical slide",
                       "iconUrl":  "https://cdn.jsdelivr.net/gh/Tinnh023/velapulse@main/games/icons/vela-brew-v10.png",
                       "rpkUrl":  "",
-                      "sizeBytes":  180161,
-                      "sha256":  "adc1214fdf2891c028bdec5162a0c875961c3d56a2f0615295f72b98427d3e14",
+                      "sizeBytes":  257680,
+                      "sha256":  "48c618d5d43b160be647fce6a9d6507c7760b2a7ba912747f5520c14c13937a6",
                       "supportedModels":  [
                                               "S5",
                                               "S4",
