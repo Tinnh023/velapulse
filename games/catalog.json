@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T01:17:22Z",
+  "updatedAt": "2026-12-16T01:25:44Z",
   "games": [
     {
       "id": "vela-flap",
@@ -57,21 +57,21 @@
     {
       "id": "vela-brew",
       "packageName": "vn.tu.vp.brew",
-      "versionCode": 15,
-      "versionName": "1.1.3",
+      "versionCode": 16,
+      "versionName": "1.1.4",
       "titleVi": "Vela Brew",
       "titleEn": "Vela Brew",
       "summaryVi": "Rót bia thủ công 16-bit bằng núm xoay đồng hồ — 30 khách hàng động vật chibi động 50 FPS với 3 biểu cảm thực (Bình tĩnh / Vui mừng / Giận dữ) & 6 tính cách phản ứng riêng, 7 dáng ly, mục tiêu 50–90% & nhạc quán rượu 32s.",
       "summaryEn": "16-bit craft beer pouring with Digital Crown — 30 animated chibi animal patrons with 3 live facial expressions (Calm / Happy / Angry) & 6 unique reaction personalities, 7 glass styles, 50-90% targets & 32s tavern BGM.",
-      "changelogVi": "v1.1.3: Đại tu hiệu năng phần cứng chống đơ cảm ứng & đơ núm xoay trên Watch S5 — giảm 52% RAM ảnh giải mã (gộp 1 ảnh khách 144×288 + 1 ảnh ly, bỏ bar_rail.png), vòng lặp 30 FPS nhường >=16ms mỗi khung, chuyển động nhân vật 8 Hz retro & đổi biểu cảm chỉ khi chuyển trạng thái, chỉnh <scroll> khít 480px & 0 gắn/gỡ DOM khi chơi.",
-      "changelogEn": "v1.1.3: Deep Watch S5 hardware stability overhaul eliminating touch/crown freezes — cut active bitmap RAM by 52% (single 144x288 patron + single glass image, dropped bar_rail), yielding 30 FPS loop (>=16ms idle per tick), crisp 8 Hz retro motion with state-transition-only expression swaps, viewport-aligned 480px <scroll> & zero gameplay DOM churn.",
+      "changelogVi": "v1.1.4: Khóa chặt chân/thân cả 30 khách hàng bám sát mặt quầy bar (thêm 12px đuôi áo + khung cắt .patron-stage khít mép bàn y=368px, triệt tiêu 100% hiện tượng bay lơ lửng khi nhún/nhảy), giữ nguyên kiến trúc siêu nhẹ -52% RAM & 30 FPS chống đơ cảm ứng/núm xoay.",
+      "changelogEn": "v1.1.4: Grounded all 30 patrons flush behind the wooden bar counter (12px tucked torso tail + overflow-clipped .patron-stage anchored at y=368px so no character ever floats during idle bobs or victory hops), preserving -52% RAM & yielding 30 FPS smoothness.",
       "category": "arcade",
       "controlsVi": "Xoay núm vật lý (S5/S4) hoặc vuốt dọc",
       "controlsEn": "Rotate Digital Crown (S5/S4) or vertical slide",
       "iconUrl": "https://cdn.jsdelivr.net/gh/Tinnh023/velapulse@main/games/icons/vela-brew-v10.png",
       "rpkUrl": "",
-      "sizeBytes": 442229,
-      "sha256": "6834ee4197efc1d927f50caa50de90ae11105ae575f3526caa8a8820e16a083d",
+      "sizeBytes": 447392,
+      "sha256": "871e30c63671c0422f7d463c2986cd50c93aab547c2bd298cfcf7d595cde659c",
       "supportedModels": [
         "S5",
         "S4",
