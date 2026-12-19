@@ -131,13 +131,13 @@
     <!-- ENGLISH -->
     <main id="contentEn">
       <div class="callout">
-        100% On-Device Processing · Zero Ads · Zero Analytics · Zero Developer Servers
+        On-Device Processing · Zero Ads · Zero Analytics · Zero Tracking Servers
       </div>
 
       <div class="card">
         <h2>1. Overview &amp; Supported Devices</h2>
         <p><strong>VelaPulse</strong> (developed by <strong>TinnhLabs</strong>, package <code>com.velapulse.watch</code>) is an independent third-party companion application designed for Xiaomi Vela smartwatches, supporting <strong>Xiaomi Watch S3, Xiaomi Watch S4 (466×466), and Xiaomi Watch S5 (480×480)</strong>. VelaPulse is <strong>not affiliated with, sponsored by, or endorsed by Xiaomi Inc.</strong></p>
-        <p>We built VelaPulse with a strict local-first architecture: your watch authentication keys, health and fitness history, notifications, navigation prompts, contacts, calendar events, watch face photos, and local backups stay exclusively on your own device. We operate <strong>no backend server</strong> that collects, stores, sells, or shares your personal information.</p>
+        <p>We built VelaPulse with a strict local-first architecture: your watch authentication keys, health and fitness history, notifications, navigation prompts, contacts, calendar events, watch face photos, and local backups stay exclusively on your own device. We operate <strong>no account, tracking, or analytics server</strong> that collects, sells, or shares your personal information (our developer endpoint at <code>velapulse-games.tinnh.io.vn</code> is used solely for Watch Games catalog/app updates and optional, user-initiated anonymous bug reports).</p>
       </div>
 
       <div class="card">
@@ -171,6 +171,7 @@
           <li><strong>Weather &amp; Air Quality (Open-Meteo):</strong> <code>api.open-meteo.com</code>, <code>air-quality-api.open-meteo.com</code>, and <code>geocoding-api.open-meteo.com</code> receive approximate coordinates or searched city names over HTTPS only when updating weather forecasts for your watch.</li>
           <li><strong>User-Shared Links:</strong> When you intentionally paste or share a public Google Photos album link (<code>photos.app.goo.gl</code>, <code>photos.google.com</code>, <code>lh3.googleusercontent.com</code>) to import watch face photos, or share a Google Maps short link (<code>maps.app.goo.gl</code>, <code>google.com/maps</code>) to set a navigation destination, the app fetches that user-provided URL directly over HTTPS.</li>
           <li><strong>Payments &amp; Subscriptions (Google Play Billing):</strong> Yearly Pro subscriptions (including any eligible 7-day free trial) and one-time Pro upgrades are processed securely by Google Play Billing (<code>com.android.billingclient</code>). VelaPulse never accesses or stores your payment card details.</li>
+          <li><strong>Optional, User-Initiated Anonymous Bug Reports (<code>velapulse-games.tinnh.io.vn</code>):</strong> Sent <strong>only</strong> when you explicitly tap <em>Send Anonymous Bug Report</em>, preview the exact JSON payload, and confirm sending over HTTPS (never sent silently or in the background). Includes only non-personal technical data: phone model/OS version/screen size, Watch model/profile/firmware version, app version/locale/Pro status, up to 40 structured protocol event codes, your optional short note (≤ 500 chars), and an optional redacted app-only crash summary if you check the box. Contains <strong>zero PII</strong> (no authentication keys, MAC addresses, serial numbers, device IDs, contacts, notification contents, GPS coordinates, or raw client IP addresses; double-scrubbed before transmission).</li>
         </ul>
       </div>
 
@@ -178,8 +179,8 @@
         <h2>4. Zero Ads, Zero Analytics, Data Retention &amp; Deletion</h2>
         <ul>
           <li><strong>Zero Advertising &amp; Analytics SDKs:</strong> VelaPulse contains <strong>zero advertisements</strong>, no Advertising ID usage, and no third-party analytics or crash-telemetry SDKs.</li>
-          <li><strong>No User Accounts &amp; Instant Data Erasure:</strong> VelaPulse requires <strong>no user account or login</strong> (cloud account deletion is not applicable). Because all app data is stored exclusively on your device, uninstalling VelaPulse or clearing app storage in Android Settings immediately and permanently erases all local settings, pairing keys, watch face caches, and health history.</li>
-          <li><strong>Redacted Bug Reports:</strong> If you manually export a diagnostic log for technical support, VelaPulse automatically redacts API keys, hexadecimal encryption keys, Bluetooth MAC addresses, and phone numbers before sharing.</li>
+          <li><strong>No User Accounts &amp; Instant Local Erasure:</strong> VelaPulse requires <strong>no user account or login</strong> (cloud account deletion is not applicable). Because your personal app data is stored exclusively on your device, uninstalling VelaPulse or clearing app storage in Android Settings immediately and permanently erases all local settings, pairing keys, watch face caches, and health history.</li>
+          <li><strong>Bug Report Retention &amp; Deletion (30 Days):</strong> Optional anonymous bug reports uploaded to our private Cloudflare R2 storage at <code>velapulse-games.tinnh.io.vn</code> are <strong>never shared with third parties</strong> and are <strong>automatically deleted after 30 days</strong>. To request early deletion, email <a href="mailto:crystalheart1997@gmail.com"><strong>crystalheart1997@gmail.com</strong></a> with the short <code>reportId</code> (for example, <code>VP-20261219-A7F2</code>) shown after submission.</li>
         </ul>
       </div>
 
@@ -194,13 +195,13 @@
     <!-- VIETNAMESE -->
     <main id="contentVi" class="hidden">
       <div class="callout">
-        100% Xử lý cục bộ trên thiết bị · Không quảng cáo · Không theo dõi · Không máy chủ thu thập dữ liệu
+        Xử lý cục bộ trên thiết bị · Không quảng cáo · Không SDK phân tích · Không máy chủ theo dõi
       </div>
 
       <div class="card">
         <h2>1. Tổng quan &amp; Thiết bị hỗ trợ</h2>
         <p><strong>VelaPulse</strong> (phát triển bởi <strong>TinnhLabs</strong>, mã gói <code>com.velapulse.watch</code>) là ứng dụng đồng hành bên thứ 3 độc lập dành cho đồng hồ thông minh chạy nền tảng Xiaomi Vela, hỗ trợ <strong>Xiaomi Watch S3, Xiaomi Watch S4 (466×466) và Xiaomi Watch S5 (480×480)</strong>. VelaPulse <strong>không thuộc, không liên kết và không được bảo trợ bởi Xiaomi Inc.</strong></p>
-        <p>Ứng dụng được xây dựng theo kiến trúc cục bộ tuyệt đối: khóa kết nối đồng hồ, dữ liệu sức khỏe và tập luyện, thông báo, chỉ dẫn dẫn đường, danh bạ, sự kiện lịch, ảnh mặt đồng hồ và bản sao lưu đều được lưu và xử lý hoàn toàn trên điện thoại của bạn. Chúng tôi <strong>không vận hành máy chủ riêng</strong> để thu thập, lưu trữ, bán hay chia sẻ thông tin cá nhân của người dùng.</p>
+        <p>Ứng dụng được xây dựng theo kiến trúc cục bộ tuyệt đối: khóa kết nối đồng hồ, dữ liệu sức khỏe và tập luyện, thông báo, chỉ dẫn dẫn đường, danh bạ, sự kiện lịch, ảnh mặt đồng hồ và bản sao lưu đều được lưu và xử lý hoàn toàn trên điện thoại của bạn. Chúng tôi <strong>không vận hành máy chủ tài khoản hay theo dõi</strong> để thu thập, bán hay chia sẻ thông tin cá nhân của người dùng (máy chủ <code>velapulse-games.tinnh.io.vn</code> chỉ phục vụ danh mục Watch Games/cập nhật ứng dụng và tính năng gửi báo cáo lỗi ẩn danh tùy chọn khi bạn chủ động xác nhận).</p>
       </div>
 
       <div class="card">
@@ -234,6 +235,7 @@
           <li><strong>Thời tiết &amp; Chất lượng không khí (Open-Meteo):</strong> <code>api.open-meteo.com</code>, <code>air-quality-api.open-meteo.com</code> và <code>geocoding-api.open-meteo.com</code> chỉ nhận tọa độ khu vực hoặc tên thành phố bạn tìm kiếm qua HTTPS khi cập nhật dự báo thời tiết cho đồng hồ.</li>
           <li><strong>Liên kết do người dùng chia sẻ:</strong> Khi bạn chủ động dán hoặc chia sẻ liên kết album Google Photos công khai (<code>photos.app.goo.gl</code>, <code>photos.google.com</code>, <code>lh3.googleusercontent.com</code>) để nhập ảnh mặt đồng hồ, hoặc chia sẻ liên kết rút gọn Google Maps (<code>maps.app.goo.gl</code>, <code>google.com/maps</code>) để chọn điểm đến, ứng dụng sẽ tải trực tiếp URL bạn cung cấp qua HTTPS.</li>
           <li><strong>Thanh toán &amp; Gói thuê bao (Google Play Billing):</strong> Gói thuê bao Pro hàng năm (bao gồm 7 ngày dùng thử miễn phí nếu đủ điều kiện) và các gói nâng cấp mua 1 lần được xử lý an toàn bởi Google Play Billing (<code>com.android.billingclient</code>). VelaPulse không bao giờ tiếp cận hay lưu thông tin thẻ thanh toán của bạn.</li>
+          <li><strong>Báo cáo lỗi ẩn danh tùy chọn do người dùng chủ động gửi (<code>velapulse-games.tinnh.io.vn</code>):</strong> Chỉ được gửi qua HTTPS khi bạn chủ động bấm <em>Gửi báo cáo lỗi (ẩn danh)</em>, xem trước đúng nội dung JSON sẽ gửi và bấm xác nhận (tuyệt đối không tự gửi ngầm). Dữ liệu chỉ gồm thông số kỹ thuật phi cá nhân: mẫu điện thoại/phiên bản Android/kích thước màn hình, mẫu đồng hồ/cấu hình màn hình/phiên bản phần mềm đồng hồ, phiên bản app/ngôn ngữ/trạng thái Pro, tối đa 40 mã sự kiện kết nối cấu trúc sẵn, ghi chú ngắn tùy chọn (≤ 500 ký tự) và tóm tắt lỗi ứng dụng đã lược bỏ thông tin nhạy cảm nếu bạn tự đánh dấu chọn. Chứa <strong>0 thông tin định danh cá nhân (0 PII)</strong>: không khóa kết nối, không địa chỉ MAC, không số sê-ri, không mã thiết bị, không danh bạ, không nội dung thông báo, không tọa độ GPS và không lưu IP thô (được lọc 2 lớp trước khi gửi).</li>
         </ul>
       </div>
 
@@ -241,8 +243,8 @@
         <h2>4. Không quảng cáo, Không SDK phân tích, Lưu trữ &amp; Xóa dữ liệu</h2>
         <ul>
           <li><strong>0 SDK quảng cáo &amp; phân tích:</strong> VelaPulse hoàn toàn <strong>không chứa quảng cáo</strong>, không sử dụng Advertising ID và không tích hợp bất kỳ SDK theo dõi hành vi hay thống kê bên thứ ba nào.</li>
-          <li><strong>Không yêu cầu tài khoản &amp; Xóa dữ liệu tức thì:</strong> VelaPulse <strong>không sử dụng tài khoản người dùng hay đăng nhập đám mây</strong> (yêu cầu xóa tài khoản trực tuyến không áp dụng). Vì toàn bộ dữ liệu chỉ lưu cục bộ trên máy, việc gỡ cài đặt ứng dụng hoặc chọn Xóa dữ liệu trong Cài đặt Android sẽ xóa vĩnh viễn ngay lập tức mọi cài đặt, khóa kết nối, bộ nhớ đệm mặt đồng hồ và lịch sử sức khỏe.</li>
-          <li><strong>Báo cáo lỗi tự động che khóa bí mật:</strong> Nếu bạn chủ động xuất tệp nhật ký lỗi để nhờ hỗ trợ, VelaPulse sẽ tự động ẩn toàn bộ API key, khóa mã hóa dạng hex, địa chỉ MAC Bluetooth và số điện thoại trước khi chia sẻ.</li>
+          <li><strong>Không yêu cầu tài khoản &amp; Xóa dữ liệu cục bộ tức thì:</strong> VelaPulse <strong>không sử dụng tài khoản người dùng hay đăng nhập đám mây</strong> (yêu cầu xóa tài khoản trực tuyến không áp dụng). Vì dữ liệu cá nhân của bạn chỉ lưu cục bộ trên máy, việc gỡ cài đặt ứng dụng hoặc chọn Xóa dữ liệu trong Cài đặt Android sẽ xóa vĩnh viễn ngay lập tức mọi cài đặt, khóa kết nối, bộ nhớ đệm mặt đồng hồ và lịch sử sức khỏe.</li>
+          <li><strong>Thời hạn lưu &amp; Xóa báo cáo lỗi ẩn danh (30 ngày):</strong> Báo cáo lỗi ẩn danh gửi tùy chọn về kho lưu trữ riêng tư Cloudflare R2 tại <code>velapulse-games.tinnh.io.vn</code> <strong>không bao giờ được chia sẻ cho bên thứ ba</strong> và sẽ <strong>tự động xóa vĩnh viễn sau 30 ngày</strong>. Nếu muốn yêu cầu xóa sớm hơn, vui lòng gửi email tới <a href="mailto:crystalheart1997@gmail.com"><strong>crystalheart1997@gmail.com</strong></a> kèm mã <code>reportId</code> (ví dụ <code>VP-20261219-A7F2</code>) hiển thị sau khi gửi.</li>
         </ul>
       </div>
 
